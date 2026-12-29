@@ -25,6 +25,7 @@ MAX_HISTORIA = 60
 MAX_POR_CORRIDA = 48      # el plan gratis de SerpApi permite 50 búsquedas por hora
 ALL_INCLUSIVE = "52"      # filtro "All-inclusive available" de Google Hotels
 PATRON_AI = re.compile(r"all[\s-]*inclusive|todo\s+incluido|decameron", re.I)
+PATRON_OPCIONAL = re.compile(r"\boption(s|al)?\b|\bopcional\b|\bavailable\b", re.I)
 
 
 def ahora():
@@ -119,7 +120,7 @@ def guardar_precio(datos, destino, estadia, h, momento):
         "destino": destino, "nombre": nombre,
         "puntaje": h.get("overall_rating"), "opiniones": h.get("reviews"),
         "estrellas": h.get("extracted_hotel_class"),
-        "ai": bool(PATRON_AI.search(texto)) or previo.get("ai", False),
+        "ai": bool(PATRON_AI.search(texto)) and not PATRON_OPCIONAL.search(texto),
         "link": h.get("link"), "foto": fotos[0].get("thumbnail"), "precios": precios,
     }
     return True
