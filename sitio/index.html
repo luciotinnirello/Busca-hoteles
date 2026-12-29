@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Busca hoteles</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f7f7;--card:#fff;--ink:#12302f;--mut:#577170;--line:#d5e2e1;--ac:#00706b;--acbg:#d9efec;--on:#fff;--warn:#8a4b00;--up:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1b1b;--card:#152727;--ink:#e6f1f0;--mut:#9db5b3;--line:#2a4141;--ac:#6fd3c9;--acbg:#1c403d;--on:#062321;--warn:#f0b45f;--up:#ff9a91}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding-bottom:90px}
+main{max-width:1080px;margin:auto;padding:20px 16px}
+h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.1rem;margin:28px 0 10px}
+p{margin:0}.mut{color:var(--mut);font-size:.88rem}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.dest{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:18px}
+.dest button{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.dest button[aria-pressed=true]{border-color:var(--ac);background:var(--acbg)}
+.dest b{display:block;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.filtros{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.filtros label{font-size:.85rem;color:var(--mut)}
+.filtros select,.filtros input[type=search]{display:block;width:100%;min-height:44px;margin-top:3px;padding:8px 10px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.filtros .ancho{grid-column:1/-1}
+.filtros .check{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--ink);font-size:.95rem}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--ac);flex:none}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.hotel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.cab{display:flex;gap:12px}.cab img{width:76px;height:76px;object-fit:cover;border-radius:8px;flex:none}
+.cab div{min-width:0}.cab h3{font-size:1rem;margin:0;overflow-wrap:anywhere}
+.precio{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.fechas{display:grid;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));gap:6px}
+.fechas div{border:1px solid var(--line);border-radius:8px;padding:5px 4px;text-align:center;font-size:.9rem;font-variant-numeric:tabular-nums}
+.fechas span{display:block;font-size:.75rem;color:var(--mut)}
+.fechas .min{background:var(--acbg);border-color:var(--ac);font-weight:700}.fechas .viejo{border-style:dashed;color:var(--mut)}
+.si{color:var(--ac)}.no{color:var(--warn)}.sube{color:var(--up)}
+.pie{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
+.pie label{display:flex;gap:8px;align-items:center;min-height:44px}
+a{color:var(--ac)}.pie a{padding:10px 0}
+#mas{display:block;margin:16px auto}.bot{background:var(--ac);color:var(--on);border:0;border-radius:8px;min-height:44px;padding:8px 16px;font-weight:600;cursor:pointer}
+.bot.sec{background:none;color:var(--ac)}
+#barra{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+[hidden]{display:none!important}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);width:min(960px,calc(100% - 20px));max-height:88vh;padding:16px}
+dialog::backdrop{background:#0008}.scroll{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th,td{padding:9px 6px}thead th{white-space:normal;min-width:96px;font-size:.88rem;vertical-align:bottom}
+tbody th{position:sticky;left:0;background:var(--card);text-align:left;font-weight:500}
+td.min{background:var(--acbg);font-weight:700}
+.vacio{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:24px;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>Hoteles all inclusive</h1>
+<p class="mut" id="sub">Cargando precios…</p>
+<div id="app" hidden>
+  <div class="dest" id="dest"></div>
+  <div class="filtros">
+    <label>Entrada<select id="fecha"></select></label>
+    <label>Ordenar por<select id="orden"><option value="precio">Más barato</option><option value="puntaje">Mejor puntaje</option><option value="baja">Mayor baja</option></select></label>
+    <label class="ancho">Buscar hotel<input type="search" id="texto" autocomplete="off"></label>
+    <label class="ancho check"><input type="checkbox" id="soloai">Solo los que dicen all inclusive</label>
+  </div>
+  <h2 id="cuenta" aria-live="polite"></h2>
+  <div class="lista" id="lista"></div>
+  <button class="bot" id="mas" hidden>Ver más</button>
+  <p class="mut" style="margin-top:24px">Los totales son los más bajos que muestra Google Hotels y pueden no incluir impuestos. “Verificar” significa que el hotel ofrece all inclusive, pero esa tarifa puede ser sin comidas. Borde punteado: el precio no apareció en la última búsqueda de esa fecha. No incluye vuelos. <a href="hoteles.csv" download>Descargar planilla</a></p>
+</div>
+<div class="vacio" id="vacio" hidden></div>
+</main>
+<div id="barra" hidden><span id="nsel" aria-live="polite"></span><span><button class="bot sec" id="limpiar">Limpiar</button><button class="bot" id="comparar">Comparar</button></span></div>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt" style="margin:0">Comparación</h2><div class="scroll" id="tabla"></div><button class="bot" id="cerrar">Cerrar</button></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=n=>'US$ '+Number(n).toLocaleString('es-AR');
+const dia=f=>+f.slice(8)+'/'+ +f.slice(5,7);
+const web=u=>/^https?:\/\//.test(u||'')?u:null;
+const cuando=t=>new Date(t).toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+let D,H=[],destino='',tope=30;const sel=new Set();
+
+// Precio de un hotel según la fecha elegida; sin fecha, el más barato de todas.
+function mejor(h){
+  const f=$('fecha').value,ps=Object.entries(h.precios).filter(([k])=>!f||k===f);
+  if(!ps.length)return null;
+  const [k,p]=ps.reduce((a,b)=>b[1].total<a[1].total?b:a),n=p.historia.length;
+  return{fecha:k,total:p.total,cambio:n>1?p.total-p.historia[n-2][1]:0};
+}
+const pasa=h=>!$('soloai').checked||h.ai;
+const viejo=(h,f)=>h.precios[f].visto<((D.busquedas[h.destino+'|'+f]||{}).ok||'');
+const link=h=>web(h.link)||'https://www.google.com/travel/search?q='+encodeURIComponent(h.nombre+' '+h.destino);
+
+function pintar(){
+  $('dest').innerHTML=D.destinos.map(d=>{
+    const t=H.filter(h=>h.destino===d&&pasa(h)).map(mejor).filter(Boolean).map(m=>m.total);
+    return `<button data-d="${esc(d)}" aria-pressed="${d===destino}">${esc(d)}<b>${t.length?usd(Math.min(...t)):'—'}</b><span class="mut">${t.length?`desde · ${t.length} ${t.length===1?'hotel':'hoteles'}`:'sin precios'}</span></button>`}).join('');
+  const q=$('texto').value.trim().toLowerCase();
+  const v=H.filter(h=>pasa(h)&&(!destino||h.destino===destino)&&h.nombre.toLowerCase().includes(q)).map(h=>({h,m:mejor(h)})).filter(x=>x.m);
+  const o=$('orden').value;
+  v.sort((a,b)=>(o==='puntaje'?(b.h.puntaje||0)-(a.h.puntaje||0):o==='baja'?a.m.cambio-b.m.cambio:0)||a.m.total-b.m.total);
+  $('cuenta').textContent=v.length?`${v.length} ${v.length===1?'hotel':'hoteles'}${destino?' en '+destino:''}`:'Ningún hotel coincide con estos filtros';
+  $('lista').innerHTML=v.slice(0,tope).map(({h,m})=>{
+    const min=Math.min(...Object.values(h.precios).map(p=>p.total)),foto=web(h.foto);
+    return `<article class="hotel"><div class="cab">${foto?`<img src="${esc(foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<div><h3>${esc(h.nombre)}</h3><p class="mut">${esc(h.destino)}${h.estrellas?` · ${esc(h.estrellas)} estrellas`:''}${h.puntaje?` · ${esc(h.puntaje)}/5`:''}${h.opiniones?` (${Number(h.opiniones).toLocaleString('es-AR')} opiniones)`:''}</p><p class="mut">${h.ai?'<span class="si">Dice all inclusive</span>':'<span class="no">Verificar all inclusive</span>'}</p></div></div>
+    <div><span class="precio">${usd(m.total)}</span> <span class="mut">entrada ${dia(m.fecha)} · ${usd(Math.round(m.total/D.viaje.noches))} por noche</span>${m.cambio?`<p class="${m.cambio<0?'si':'sube'}">${m.cambio<0?'Bajó':'Subió'} ${usd(Math.abs(m.cambio))} en el último cambio</p>`:''}</div>
+    <div class="fechas">${D.fechas.map(f=>{const p=h.precios[f];return `<div class="${p?(p.total===min?'min ':'')+(viejo(h,f)?'viejo':''):''}"><span>${dia(f)}</span>${p?p.total.toLocaleString('es-AR'):'—'}</div>`}).join('')}</div>
+    <div class="pie"><label><input type="checkbox" data-k="${esc(h.k)}" ${sel.has(h.k)?'checked':''}>Comparar</label><a href="${esc(link(h))}" target="_blank" rel="noopener noreferrer">Ver hotel</a></div></article>`}).join('');
+  $('lista').querySelectorAll('img').forEach(i=>i.onerror=()=>i.remove());
+  $('mas').hidden=v.length<=tope;barra();
+}
+function barra(){$('barra').hidden=!sel.size;$('nsel').textContent=`${sel.size} ${sel.size===1?'elegido':'elegidos'}`;$('comparar').disabled=sel.size<2;$('comparar').style.opacity=sel.size<2?.5:1}
+function comparar(){
+  const hs=H.filter(h=>sel.has(h.k)),fila=(t,fn)=>`<tr><th scope="row">${t}</th>${hs.map(h=>`<td>${fn(h)}</td>`).join('')}</tr>`;
+  const precios=D.fechas.map(f=>{const ps=hs.map(h=>h.precios[f]?.total),m=Math.min(...ps.filter(Boolean));
+    return `<tr><th scope="row">Entrada ${dia(f)}</th>${ps.map(p=>`<td class="${p===m?'min':''}">${p?usd(p):'—'}</td>`).join('')}</tr>`}).join('');
+  $('tabla').innerHTML=`<table><thead><tr><td></td>${hs.map(h=>`<th scope="col">${esc(h.nombre)}</th>`).join('')}</tr></thead><tbody>${fila('Destino',h=>esc(h.destino))}${precios}${fila('Puntaje',h=>esc(h.puntaje??'—'))}${fila('Opiniones',h=>h.opiniones?Number(h.opiniones).toLocaleString('es-AR'):'—')}${fila('Estrellas',h=>esc(h.estrellas??'—'))}${fila('All inclusive',h=>h.ai?'Sí, lo dice':'Verificar')}${fila('Enlace',h=>`<a href="${esc(link(h))}" target="_blank" rel="noopener noreferrer">Ver</a>`)}</tbody></table>`;
+  $('dlg').showModal();
+}
+function vacio(t){$('sub').textContent='';$('vacio').hidden=false;$('vacio').textContent=t}
+fetch('datos.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;H=Object.entries(d.hoteles).map(([k,h])=>({...h,k}));
+  if(!H.length)return vacio('Todavía no hay precios. Aparecen cuando termina la primera corrida en GitHub Actions.');
+  const v=d.viaje,e=v.edades.length;
+  $('sub').textContent=`Total por ${v.noches} noches para ${v.adultos} ${v.adultos===1?'adulto':'adultos'}${e?` y ${e} ${e===1?'menor':'menores'}`:''}. Actualizado el ${cuando(d.actualizado)}.`;
+  $('fecha').innerHTML='<option value="">La más barata</option>'+d.fechas.map(f=>`<option value="${f}">${dia(f)}</option>`).join('');
+  $('app').hidden=false;pintar();
+}).catch(()=>vacio('No se pudieron cargar los precios. Probá recargar la página.'));
+$('dest').onclick=e=>{const b=e.target.closest('button');if(b){destino=destino===b.dataset.d?'':b.dataset.d;tope=30;pintar()}};
+for(const i of['fecha','orden','texto','soloai'])$(i).addEventListener('input',()=>{tope=30;pintar()});
+$('lista').onchange=e=>{const k=e.target.dataset.k;if(k){e.target.checked?sel.add(k):sel.delete(k);barra()}};
+$('mas').onclick=()=>{tope+=30;pintar()};$('limpiar').onclick=()=>{sel.clear();pintar()};
+$('comparar').onclick=comparar;$('cerrar').onclick=()=>$('dlg').close();
+</script>
+</body>
+</html>

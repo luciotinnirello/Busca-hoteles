@@ -1,0 +1,14 @@
+{
+  "noches": 7,
+  "adultos": 2,
+  "edades_menores": [],
+  "fechas": ["2027-07-03", "2027-07-17", "2027-07-31", "2027-08-14"],
+  "destinos": {
+    "Aruba": "Aruba all inclusive resorts",
+    "San Andrés": "San Andres Isla Colombia hoteles todo incluido",
+    "Miami": "Miami Florida all inclusive resorts",
+    "Punta Cana": "Punta Cana all inclusive resorts",
+    "Cancún": "Cancun all inclusive resorts",
+    "Bayahibe": "Bayahibe Dominican Republic all inclusive resorts"
+  }
+}
