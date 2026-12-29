@@ -36,6 +36,7 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--ac);flex:none}
 .fechas .min{background:var(--acbg);border-color:var(--ac);font-weight:700}.fechas .viejo{border-style:dashed;color:var(--mut)}
 .fechas button,td button{cursor:pointer}.fechas button{text-decoration:underline;text-decoration-color:var(--mut);text-underline-offset:3px}.fechas button span{display:block}td button{background:none;border:0;min-height:44px;padding:0;font-weight:inherit;text-decoration:underline;text-underline-offset:3px}
 #ver{width:min(420px,calc(100% - 20px))}.op{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;text-decoration:none}.op b{display:block}.op:first-of-type{border-color:var(--ac);background:var(--acbg)}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px}.bk div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.bk a{border:1px solid var(--ac);border-radius:8px;padding:10px 14px;text-decoration:none;font-weight:600}
 .si{color:var(--ac)}.no{color:var(--warn)}.sube{color:var(--up)}
 .pie{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
 .pie label{display:flex;gap:8px;align-items:center;min-height:44px}
@@ -65,9 +66,10 @@ td.min{background:var(--acbg);font-weight:700}
     <label>Entrada<select id="fecha"></select></label>
     <label class="ancho">Ordenar por<select id="orden"><option value="precio">Más barato</option><option value="puntaje">Mejor puntaje</option><option value="baja">Mayor baja</option></select></label>
     <label class="ancho">Buscar hotel<input type="search" id="texto" autocomplete="off"></label>
-    <label class="ancho check"><input type="checkbox" id="soloai">Solo los que dicen all inclusive</label>
+    <label class="ancho check"><input type="checkbox" id="soloai" checked>Solo los que dicen all inclusive</label>
   </div>
   <h2 id="cuenta" aria-live="polite"></h2>
+  <div class="bk" id="bk" hidden></div>
   <div class="lista" id="lista"></div>
   <button class="bot" id="mas" hidden>Ver más</button>
   <p class="mut" style="margin-top:24px">Los totales son los más bajos que muestra Google Hotels y pueden no incluir impuestos. “Verificar” significa que el hotel ofrece all inclusive, pero esa tarifa puede ser sin comidas. Borde punteado: el precio no apareció en la última búsqueda de esa fecha. No incluye vuelos. Tocá un precio para ver la oferta. <a href="hoteles.csv" download>Descargar planilla</a></p>
@@ -76,7 +78,7 @@ td.min{background:var(--acbg);font-weight:700}
 </main>
 <div id="barra" hidden><span id="nsel" aria-live="polite"></span><span><button class="bot sec" id="limpiar">Limpiar</button><button class="bot" id="comparar">Comparar</button></span></div>
 <dialog id="dlg" aria-labelledby="dt"><h2 id="dt" style="margin:0">Comparación</h2><div class="scroll" id="tabla"></div><button class="bot" id="cerrar">Cerrar</button></dialog>
-<dialog id="ver" aria-labelledby="vt"><h2 id="vt" style="margin:0"></h2><p class="mut" id="vs"></p><a class="op" id="vg" target="_blank" rel="noopener noreferrer"><b>Google Hotels</b><span class="mut">De acá sale el precio. Muestra qué sitios lo venden.</span></a><a class="op" id="vb" target="_blank" rel="noopener noreferrer"><b>Booking</b><span class="mut">Si no tiene lugar en tus fechas, muestra otras. Mirá siempre las fechas y el precio.</span></a><button class="bot sec" id="vc">Cerrar</button></dialog>
+<dialog id="ver" aria-labelledby="vt"><h2 id="vt" style="margin:0"></h2><p class="mut" id="vs"></p><a class="op" id="vg" target="_blank" rel="noopener noreferrer"><b>Google Hotels</b><span class="mut">De acá sale el precio. Muestra qué sitios lo venden.</span></a><a class="op" id="vb" target="_blank" rel="noopener noreferrer"><b>Booking, solo all inclusive</b><span class="mut">Fijate que sea el mismo hotel y las mismas fechas: si no hay lugar, muestra otros.</span></a><button class="bot sec" id="vc">Cerrar</button></dialog>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -109,6 +111,11 @@ function pintar(){
   const o=$('orden').value;
   v.sort((a,b)=>(o==='puntaje'?(b.h.puntaje||0)-(a.h.puntaje||0):o==='baja'?a.m.cambio-b.m.cambio:0)||a.m.total-b.m.total);
   $('cuenta').textContent=v.length?`${v.length} ${v.length===1?'hotel':'hoteles'}${destino?' en '+destino:''}`:'Ningún hotel coincide con estos filtros';
+  $('bk').hidden=!destino;
+  if(destino){
+    const fs=$('fecha').value?[$('fecha').value]:D.fechas,lugar=destino==='San Andrés'?'San Andrés, Colombia':destino;
+    $('bk').innerHTML=`<b>Todos los all inclusive de ${esc(destino)} en Booking</b><p class="mut">${noches()} noches, del más barato al más caro. Elegí la entrada:</p><div>${fs.map(f=>`<a href="${esc(booking(lugar,f,noches(),{order:'price'}))}" target="_blank" rel="noopener noreferrer">${dia(f)}</a>`).join('')}</div>`;
+  }
   $('lista').innerHTML=v.slice(0,tope).map(({h,m})=>{
     const min=Math.min(...Object.values(px(h)).map(p=>p.total)),foto=web(h.foto);
     return `<article class="hotel"><div class="cab">${foto?`<img src="${esc(foto)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<div><h3>${esc(h.nombre)}</h3><p class="mut">${esc(h.destino)}${h.estrellas?` · ${esc(h.estrellas)} estrellas`:''}${h.puntaje?` · ${esc(h.puntaje)}/5`:''}${h.opiniones?` (${Number(h.opiniones).toLocaleString('es-AR')} opiniones)`:''}</p><p class="mut">${h.ai?'<span class="si">Dice all inclusive</span>':'<span class="no">Verificar all inclusive</span>'}</p></div></div>
@@ -129,15 +136,16 @@ function google(h,f,n){
   if(h.token)return `https://www.google.com/travel/hotels/entity/${encodeURIComponent(h.token)}?`+new URLSearchParams({hl:'es',curr:'USD',ts});
   return 'https://www.google.com/travel/search?'+new URLSearchParams({q:h.nombre.replace(/[^\p{L}\p{N} ]/gu,' '),hl:'es',curr:'USD',ts});
 }
-function booking(h,f,n){
-  const v=D.viaje,q=new URLSearchParams({ss:h.nombre+' '+h.destino,checkin:f,checkout:salida(f,n),group_adults:v.adultos,no_rooms:1,group_children:v.edades.length,selected_currency:'USD',lang:'es'});
+// mealplan=4 es el filtro "Todo incluido" de Booking.
+function booking(lugar,f,n,extra={}){
+  const v=D.viaje,q=new URLSearchParams({ss:lugar,checkin:f,checkout:salida(f,n),group_adults:v.adultos,no_rooms:1,group_children:v.edades.length,selected_currency:'USD',lang:'es',nflt:'mealplan=4',...extra});
   v.edades.forEach(e=>q.append('age',e));return 'https://www.booking.com/searchresults.html?'+q;
 }
 function ofertas(e){
   const b=e.target.closest('[data-v]');if(!b)return;
   const h=H.find(x=>x.k===b.dataset.v),f=b.dataset.f,n=+b.dataset.n;
   $('vt').textContent=h.nombre;$('vs').textContent=`${dia(f)} al ${dia(salida(f,n))}, ${n} noches: ${usd(px(h,n)[f].total)}`;
-  $('vg').href=google(h,f,n);$('vb').href=booking(h,f,n);$('ver').showModal();
+  $('vg').href=google(h,f,n);$('vb').href=booking(h.nombre+' '+h.destino,f,n);$('ver').showModal();
 }
 function barra(){$('barra').hidden=!sel.size;$('nsel').textContent=`${sel.size} ${sel.size===1?'elegido':'elegidos'}`;$('comparar').disabled=sel.size<2;$('comparar').style.opacity=sel.size<2?.5:1}
 function comparar(){
