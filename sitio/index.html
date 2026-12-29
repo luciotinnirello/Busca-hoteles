@@ -76,7 +76,7 @@ td.min{background:var(--acbg);font-weight:700}
 </main>
 <div id="barra" hidden><span id="nsel" aria-live="polite"></span><span><button class="bot sec" id="limpiar">Limpiar</button><button class="bot" id="comparar">Comparar</button></span></div>
 <dialog id="dlg" aria-labelledby="dt"><h2 id="dt" style="margin:0">Comparación</h2><div class="scroll" id="tabla"></div><button class="bot" id="cerrar">Cerrar</button></dialog>
-<dialog id="ver" aria-labelledby="vt"><h2 id="vt" style="margin:0"></h2><p class="mut" id="vs"></p><a class="op" id="vg" target="_blank" rel="noopener noreferrer"><b>Google Hotels</b><span class="mut">De acá sale el precio. Muestra qué sitios lo venden.</span></a><a class="op" id="vb" target="_blank" rel="noopener noreferrer"><b>Booking</b><span class="mut">Puede tener otro precio o no tener lugar.</span></a><button class="bot sec" id="vc">Cerrar</button></dialog>
+<dialog id="ver" aria-labelledby="vt"><h2 id="vt" style="margin:0"></h2><p class="mut" id="vs"></p><a class="op" id="vg" target="_blank" rel="noopener noreferrer"><b>Google Hotels</b><span class="mut">De acá sale el precio. Muestra qué sitios lo venden.</span></a><a class="op" id="vb" target="_blank" rel="noopener noreferrer"><b>Booking</b><span class="mut">Si no tiene lugar en tus fechas, muestra otras. Mirá siempre las fechas y el precio.</span></a><button class="bot sec" id="vc">Cerrar</button></dialog>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -125,7 +125,9 @@ function google(h,f,n){
   const fechas=c(18,[...c(10,d(f)),...c(18,d(salida(f,n))),24,n]);
   const b=[8,1,...c(26,[...c(18,[...fechas,50,2,16,0]),...c(42,[10,5,58,3,85,83,68])])];
   const ts=btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-  return 'https://www.google.com/travel/search?'+new URLSearchParams({q:h.nombre+' '+h.destino,hl:'es',curr:'USD',ts});
+  // Con el identificador se abre la ficha exacta; buscar por nombre a veces no encuentra nada.
+  if(h.token)return `https://www.google.com/travel/hotels/entity/${encodeURIComponent(h.token)}?`+new URLSearchParams({hl:'es',curr:'USD',ts});
+  return 'https://www.google.com/travel/search?'+new URLSearchParams({q:h.nombre.replace(/[^\p{L}\p{N} ]/gu,' '),hl:'es',curr:'USD',ts});
 }
 function booking(h,f,n){
   const v=D.viaje,q=new URLSearchParams({ss:h.nombre+' '+h.destino,checkin:f,checkout:salida(f,n),group_adults:v.adultos,no_rooms:1,group_children:v.edades.length,selected_currency:'USD',lang:'es'});

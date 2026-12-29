@@ -121,7 +121,8 @@ def guardar_precio(datos, destino, estadia, h, momento):
         "puntaje": h.get("overall_rating"), "opiniones": h.get("reviews"),
         "estrellas": h.get("extracted_hotel_class"),
         "ai": bool(PATRON_AI.search(texto)) and not PATRON_OPCIONAL.search(texto),
-        "link": h.get("link"), "foto": fotos[0].get("thumbnail"), "precios": precios,
+        "link": h.get("link"), "token": h.get("property_token") or previo.get("token"),
+        "foto": fotos[0].get("thumbnail"), "precios": precios,
     }
     return True
 
