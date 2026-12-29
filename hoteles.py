@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Actualiza sitio/datos.json con precios de hoteles all inclusive (Google Hotels vía SerpApi).
 
-Cada búsqueda cubre un destino y una fecha. En cada corrida se renuevan solo las más
+Cada búsqueda cubre un destino, una fecha y una cantidad de noches. En cada corrida se renuevan solo las más
 viejas, repartiendo el cupo mensual de SerpApi hasta el día en que se renueva.
 Con COMPLETO=true se renuevan todas de una vez.
 No necesita instalar ninguna librería.
@@ -22,6 +22,7 @@ RAIZ = Path(__file__).resolve().parent
 CORRIDAS_POR_DIA = 4      # tiene que coincidir con el cron del workflow
 DIAS_VIGENCIA = 10        # un precio que no reaparece en este plazo se descarta
 MAX_HISTORIA = 60
+MAX_POR_CORRIDA = 48      # el plan gratis de SerpApi permite 50 búsquedas por hora
 ALL_INCLUSIVE = "52"      # filtro "All-inclusive available" de Google Hotels
 PATRON_AI = re.compile(r"all[\s-]*inclusive|todo\s+incluido|decameron", re.I)
 
@@ -34,11 +35,11 @@ def leer_config():
     try:
         c = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
         fechas = sorted({date.fromisoformat(f).isoformat() for f in c["fechas"]})
-        cfg = {"noches": int(c["noches"]), "adultos": int(c["adultos"]),
+        cfg = {"noches": sorted({int(n) for n in c["noches"]}), "adultos": int(c["adultos"]),
                "edades": [int(e) for e in c["edades_menores"]], "destinos": dict(c["destinos"])}
     except (ValueError, KeyError, TypeError) as e:
         sys.exit(f"config.json tiene un error: {e}")
-    if cfg["noches"] < 1 or cfg["adultos"] < 1 or any(not 1 <= e <= 17 for e in cfg["edades"]):
+    if not cfg["noches"] or cfg["noches"][0] < 1 or cfg["adultos"] < 1 or any(not 1 <= e <= 17 for e in cfg["edades"]):
         sys.exit("config.json: noches y adultos van de 1 en adelante; las edades, de 1 a 17.")
     cfg["fechas"] = [f for f in fechas if f >= date.today().isoformat()]
     if not cfg["fechas"]:
@@ -70,19 +71,19 @@ def cupo(clave, completo, total):
     quedan = cuenta.get("total_searches_left")
     if not isinstance(quedan, int):
         print("No pude leer el cupo de SerpApi; hago 2 búsquedas.")
-        return total if completo else 2
+        return min(total, MAX_POR_CORRIDA) if completo else 2
     try:
         dias = (date.fromisoformat(str(cuenta.get("plan_renewal_date"))[:10]) - date.today()).days
     except ValueError:
         dias = 30
     corridas = max(1, dias * CORRIDAS_POR_DIA)
     print(f"Quedan {quedan} búsquedas y faltan {dias} días para la renovación.")
-    return min(quedan, total if completo else math.ceil(quedan / corridas))
+    return min(quedan, MAX_POR_CORRIDA, total if completo else math.ceil(quedan / corridas))
 
 
-def buscar(consulta, entrada, cfg, clave):
+def buscar(consulta, entrada, noches, cfg, clave):
     """Devuelve (hoteles, error)."""
-    salida = date.fromisoformat(entrada) + timedelta(days=cfg["noches"])
+    salida = date.fromisoformat(entrada) + timedelta(days=noches)
     params = {
         "engine": "google_hotels", "api_key": clave, "q": consulta,
         "check_in_date": entrada, "check_out_date": salida.isoformat(),
@@ -99,7 +100,7 @@ def buscar(consulta, entrada, cfg, clave):
     return datos.get("properties") or [], None
 
 
-def guardar_precio(datos, destino, entrada, h, momento):
+def guardar_precio(datos, destino, estadia, h, momento):
     total = (h.get("total_rate") or {}).get("extracted_lowest")
     nombre = h.get("name")
     if not total or not nombre:
@@ -110,10 +111,10 @@ def guardar_precio(datos, destino, entrada, h, momento):
     clave = f"{destino}|{nombre}"
     previo = datos["hoteles"].get(clave, {})
     precios = previo.get("precios", {})
-    historia = precios.get(entrada, {}).get("historia", [])
+    historia = precios.get(estadia, {}).get("historia", [])
     if not historia or historia[-1][1] != total:
         historia = (historia + [[momento[:10], total]])[-MAX_HISTORIA:]
-    precios[entrada] = {"total": total, "visto": momento, "historia": historia}
+    precios[estadia] = {"total": total, "visto": momento, "historia": historia}
     datos["hoteles"][clave] = {
         "destino": destino, "nombre": nombre,
         "puntaje": h.get("overall_rating"), "opiniones": h.get("reviews"),
@@ -124,13 +125,13 @@ def guardar_precio(datos, destino, entrada, h, momento):
     return True
 
 
-def depurar(datos, cfg):
-    """Saca destinos y fechas que ya no se buscan, y precios que dejaron de aparecer."""
+def depurar(datos, cfg, estadias):
+    """Saca destinos y estadías que ya no se buscan, y precios que dejaron de aparecer."""
     limite = (datetime.now(timezone.utc) - timedelta(days=DIAS_VIGENCIA)).strftime("%Y-%m-%dT%H:%M:%SZ")
     for clave, h in list(datos["hoteles"].items()):
         for f, p in list(h["precios"].items()):
             ultima = datos["busquedas"].get(f"{h['destino']}|{f}", {}).get("ok") or ""
-            if f not in cfg["fechas"] or (p["visto"] < limite and p["visto"] < ultima):
+            if f not in estadias or (p["visto"] < limite and p["visto"] < ultima):
                 del h["precios"][f]
         if not h["precios"] or h["destino"] not in cfg["destinos"]:
             del datos["hoteles"][clave]
@@ -139,11 +140,12 @@ def depurar(datos, cfg):
 def escribir_csv(datos, ruta):
     with open(ruta, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["destino", "hotel", "entrada", "total_usd", "puntaje", "opiniones",
+        w.writerow(["destino", "hotel", "entrada", "noches", "total_usd", "puntaje", "opiniones",
                     "estrellas", "dice_all_inclusive", "visto"])
         for h in datos["hoteles"].values():
-            for entrada, p in sorted(h["precios"].items()):
-                w.writerow([h["destino"], h["nombre"], entrada, p["total"], h["puntaje"],
+            for estadia, p in sorted(h["precios"].items()):
+                entrada, noches = estadia.split("|")
+                w.writerow([h["destino"], h["nombre"], entrada, noches, p["total"], h["puntaje"],
                             h["opiniones"], h["estrellas"], "sí" if h["ai"] else "verificar", p["visto"]])
 
 
@@ -154,14 +156,16 @@ def main():
     completo = os.environ.get("COMPLETO") == "true"
     cfg = leer_config()
     archivo = RAIZ / "sitio" / "datos.json"
-    viaje = {k: cfg[k] for k in ("noches", "adultos", "edades")}
+    viaje = {k: cfg[k] for k in ("adultos", "edades")}
     datos = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else {}
-    if datos.get("viaje") != viaje:  # con otros pasajeros o noches los precios viejos no sirven
+    if datos.get("viaje") != viaje:  # con otros pasajeros los precios viejos no sirven
         datos = {"hoteles": {}, "busquedas": {}}
-    datos.update(viaje=viaje, fechas=cfg["fechas"], destinos=list(cfg["destinos"]))
+    datos.update(viaje=viaje, noches=cfg["noches"], fechas=cfg["fechas"], destinos=list(cfg["destinos"]))
 
-    pares = [(d, f) for f in cfg["fechas"] for d in cfg["destinos"]]
-    validas = {f"{d}|{f}" for d, f in pares}
+    # Una estadía es "fecha de entrada|noches"
+    estadias = [f"{f}|{n}" for n in cfg["noches"] for f in cfg["fechas"]]
+    pares = [(d, e) for e in estadias for d in cfg["destinos"]]
+    validas = {"|".join(p) for p in pares}
     datos["busquedas"] = {k: v for k, v in datos["busquedas"].items() if k in validas}
     primera_vez = not datos["busquedas"]
     pares.sort(key=lambda p: datos["busquedas"].get("|".join(p), {}).get("intento", ""))
@@ -169,21 +173,23 @@ def main():
     print(f"Renuevo {n} de {len(pares)} búsquedas.")
 
     fallas = 0
-    for destino, entrada in pares[:n]:
+    for destino, estadia in pares[:n]:
+        entrada, noches = estadia.split("|")
+        etiqueta = f"{destino} {entrada} ({noches} noches)"
         momento = ahora()
-        estado = datos["busquedas"].setdefault(f"{destino}|{entrada}", {})
+        estado = datos["busquedas"].setdefault(f"{destino}|{estadia}", {})
         estado["intento"] = momento
-        hoteles, error = buscar(cfg["destinos"][destino], entrada, cfg, clave)
+        hoteles, error = buscar(cfg["destinos"][destino], entrada, int(noches), cfg, clave)
         estado["error"] = error
         if error:
             fallas += 1
-            print(f"{destino} {entrada}: {error}")
+            print(f"{etiqueta}: {error}")
             continue
         estado["ok"] = momento
-        guardados = sum(guardar_precio(datos, destino, entrada, h, momento) for h in hoteles)
-        print(f"{destino} {entrada}: {guardados} hoteles")
+        guardados = sum(guardar_precio(datos, destino, estadia, h, momento) for h in hoteles)
+        print(f"{etiqueta}: {guardados} hoteles")
 
-    depurar(datos, cfg)
+    depurar(datos, cfg, estadias)
     if n and fallas < n:
         datos["actualizado"] = ahora()
     archivo.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

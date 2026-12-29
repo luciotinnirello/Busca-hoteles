@@ -1,8 +1,8 @@
 {
-  "noches": 7,
+  "noches": [7, 10],
   "adultos": 2,
   "edades_menores": [],
-  "fechas": ["2027-07-03", "2027-07-17", "2027-07-31", "2027-08-14"],
+  "fechas": ["2027-07-10", "2027-08-14", "2027-09-11"],
   "destinos": {
     "Aruba": "Aruba all inclusive resorts",
     "San Andrés": "San Andres Isla Colombia hoteles todo incluido",
