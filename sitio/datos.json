@@ -4,12 +4,12 @@
    "destino": "Aruba",
    "nombre": "Hotel Riu Palace Aruba",
    "puntaje": 4.3,
-   "opiniones": 5458,
+   "opiniones": 5459,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.riu.com/en/hotel/aruba/palmbeach/hotel-riu-palace-aruba?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=XAB",
    "token": "ChgIp6SFn4ObvsfBARoLL2cvMXRkM3NrNmMQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPCYuqGf2odNUMBLPhpA6RQGiKEU0KYMjAV9Q3LQryvt_O0mDErcN1rmq6pdfAdCDEmh7CMA8JAtu9x3kTPIu4PZdWI8EG_2XbWIPx3gHtG3ennqQDUNKFxAgjek4_Q7ZMQlLEfGVRYlk=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmK69RnihdFRH7TVl81zRnIFOujRnkio7BeYLzZwYVidtm-czhPnOxxaUKmxLc2DYUNh_2UAJxAOO3cV5hGlvR2WWWZU3nj317zkk7bnfgFcSA6MIQ2vAxgMg0JaEIblkV5eRWDo8LR0I=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 5849,
@@ -36,12 +36,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3959,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 5254,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        3959
+      ],
+      [
+       "2026-12-31",
+       5254
       ]
      ]
     },
@@ -81,7 +85,7 @@
    "destino": "Aruba",
    "nombre": "Barceló Aruba - All Inclusive",
    "puntaje": 4.5,
-   "opiniones": 8866,
+   "opiniones": 8876,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.barcelo.com/en-us/barcelo-aruba/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7298",
@@ -110,7 +114,7 @@
     },
     "2027-09-11|7": {
      "total": 4047,
-     "visto": "2026-12-29T16:41:47Z",
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
@@ -186,12 +190,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2376,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 2352,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        2376
+      ],
+      [
+       "2026-12-31",
+       2352
       ]
      ]
     },
@@ -236,7 +244,7 @@
    "ai": false,
    "link": "https://www.amsterdammanor.com/?utm_source=GMB&utm_medium=GMB&utm_campaign=GMB&utm_content=GMB&utm_term=GMB",
    "token": "ChcIwY-r3YOi-c0TGgsvZy8xdHMzMDl4dhAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQqI00Rt57flFUcUmSnRhSylbOF1yACVUqoEdD1yKSeAOdkbNFb8zXwFqduvXjzZ-3CPtJU4LkDTAoMIxF35FPp_HSQIaQnqYFcuxyITl23lCiuR89tsuTgDGhk2BZWopSMKI=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNB9MIbtrxFGrhuYr2P9HgcVxIiPJSVrYjQ4K69XReKQ3Qbo71L03nztSRNdU3rfHe9Joh5LBzod8ZAlhVeLipVt0hT-yHLh5vllpangZIjIxBQsZhtkOSJ9c_3hBrvS-5Oxw=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2212,
@@ -263,12 +271,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2518,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 2458,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        2518
+      ],
+      [
+       "2026-12-31",
+       2458
       ]
      ]
     },
@@ -308,12 +320,12 @@
    "destino": "Aruba",
    "nombre": "Hyatt Regency Aruba Resort Spa and Casino",
    "puntaje": 4.5,
-   "opiniones": 3127,
+   "opiniones": 3128,
    "estrellas": 4,
    "ai": false,
    "link": "https://www.hyatt.com/hyatt-regency/en-US/aruba-hyatt-regency-aruba-resort-spa-and-casino?src=corp_lclb_google_seo_aruba&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChcI65fZnfS1t6iYARoKL20vMGhuOWt4ORAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOw5L9GT-0ENHUtJ7VYspqwXH96NW08pTRIJ_XzJmTAajYaVVCLs1aifRNF1rAYzuHS4OOI8YBPnnj8SwL0OoLgqvQFm0TAbvQ6N6iSoZxp13l-kSxT8-mk7BGvJCkL9Te-DJM5Cn7yF1Q=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcB1kAk8XmiO3ke80LEXaRJ-zkGG7MC8y3npkFnmXVoBRl0aiXNfj9vR39SmJkLnFrfVwoYhgBr1xTPd97-TjaDNteaCrXtvjnEMjuzpYkN8eLouGUWfqWsBsXBEmIoEkP67wBQ8o6QrZW=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 4697,
@@ -340,12 +352,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3686,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 3640,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        3686
+      ],
+      [
+       "2026-12-31",
+       3640
       ]
      ]
     },
@@ -390,7 +406,7 @@
    "ai": false,
    "link": "https://www.marriott.com/en-us/hotels/auabr-renaissance-wind-creek-aruba-resort/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
    "token": "ChoIy73j0abfj8mCARoNL2cvMTFieXNqcDR3ZBAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7czZ9RZTCC5ciEl3pCsC_fxqZCC2iO6wHcuw5ft7u4pZMGJk7adDRJmhQv7Wo1C541FeIMHjLCGYHRpStGrHnzq7o8H_nfIxa52h0LVyBJwulyEYsbrm7w2di9pwpF6rSS_XBY1oItlk=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgy1mraGjGRBNL9aS0qawk0_BTAl2EHDdboQ2gkTq9M9LLyh-MVWsIwp-F55Rh5iYniySxKAokZ3SwOXa3XK8CrparHKmkOLMP5y1baTUDxptDtp4dUT2QuRNqb5WDpRrkd_6POQy3uIJs=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2891,
@@ -417,12 +433,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2788,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 3138,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        2788
+      ],
+      [
+       "2026-12-31",
+       3138
       ]
      ]
     },
@@ -491,7 +511,7 @@
     },
     "2027-09-11|7": {
      "total": 5499,
-     "visto": "2026-12-29T16:41:47Z",
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
@@ -535,7 +555,7 @@
    "destino": "Aruba",
    "nombre": "Holiday Inn Resort Aruba-Beach Resort & Casino by IHG",
    "puntaje": 4.1,
-   "opiniones": 4607,
+   "opiniones": 4610,
    "estrellas": 4,
    "ai": false,
    "link": "https://www.ihg.com/holidayinnresorts/hotels/us/en/aruba/auaan/hoteldetail?cm_mmc=GoogleMaps-_-RS-_-AW-_-AUAAN",
@@ -567,12 +587,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3350,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 3647,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        3350
+      ],
+      [
+       "2026-12-31",
+       3647
       ]
      ]
     },
@@ -612,7 +636,7 @@
    "destino": "Aruba",
    "nombre": "Bluegreen La Cabana Beach Resort & Casino",
    "puntaje": 4.6,
-   "opiniones": 3365,
+   "opiniones": 3366,
    "estrellas": 4,
    "ai": false,
    "link": "https://www.tophotelreservations.com/now-available/la-cabana-beach-resort-and-casino/?utm_source=yext&utm_medium=organic&utm_campaign=lcbr-yext-listing&utm_content=yext-listing_website_url",
@@ -645,7 +669,7 @@
     },
     "2027-09-11|7": {
      "total": 2557,
-     "visto": "2026-12-29T16:41:47Z",
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
@@ -684,7 +708,7 @@
    "ai": false,
    "link": "https://eaglearuba.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
    "token": "ChcI3L_y0NCp-doLGgsvZy8xdnZ5ejN2MBAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXGawGksbrD40BQN4D8gaXG9Ayco9lk8MBbyixRqQ3SVImEJh_ikpFAjPP_vjCTH1fzf5dm5xXBJ-jIooCPt8X8GuIiu_5-5c3JL26EQncI1MHOwZwLbQhLZl0TNQNF9JwvDUY7KCNAVbu=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiETmQdIxtsUImRfEFFOHDqvF_N0bGANrZfC7k0vCH7T4dhhX3tFyHeA36CS8Ne2UFfBs4_LT3PSwV0KWsi1eBputdlb0TeTdu-L6BKEp0kKada7Hw9eBn6KbMQrYuYiVw6ULQOkZyR8WbC=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2415,
@@ -711,12 +735,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2274,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 2163,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        2274
+      ],
+      [
+       "2026-12-31",
+       2163
       ]
      ]
     },
@@ -785,7 +813,7 @@
     },
     "2027-09-11|7": {
      "total": 5141,
-     "visto": "2026-12-29T16:41:47Z",
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
@@ -819,7 +847,7 @@
    "destino": "Aruba",
    "nombre": "Hotel Riu Palace Antillas",
    "puntaje": 4.3,
-   "opiniones": 5032,
+   "opiniones": 5034,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.riu.com/en/hotel/aruba/palmbeach/hotel-riu-palace-antillas?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=XAN",
@@ -847,12 +875,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3528,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 4898,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        3528
+      ],
+      [
+       "2026-12-31",
+       4898
       ]
      ]
     },
@@ -892,12 +924,12 @@
    "destino": "Aruba",
    "nombre": "JOIA Aruba by Iberostar",
    "puntaje": 4.8,
-   "opiniones": 2439,
+   "opiniones": 2441,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.iberostar.com/eu/hotels/eagle-beach/joia-aruba-by-iberostar/?utm_source=gmb&utm_medium=organic&utm_campaign=IBSVOL_AME_SEOLOC_GMB_AW_EN_ARU_ARU_ARU_ARB_PULL_NA_NA_NA_NA_NA",
    "token": "ChoI5Km7wpmy7qDlARoNL2cvMTF2NGx3MXhydxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wji1A9w5x12fvl94neJKEsBMJ0h-63ZlXFW1LDfbu3dBezb82_iNQIlRXLwXtZEoqNABXA_ep-MKteM6Tg40BzwzunS-NlPE0AiY5Cr7GKPIA2rTj2tRo21Abyu5Pb0WkzPhellMdZM2aI=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8Om4FqoTT5SB0pdYOBK_tlzxeh1-Re6-J_V9_3zCAdTIBXb4BFOw0ChAq4N4ZUOgMl-OBzlOCm-E6iJyFlzTzSbusKuzNaIQzZ0v59ggbD2PD6UxmGGmagJMTf5q6RNxiIrUu2n8xaxo=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 4281,
@@ -924,12 +956,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 4178,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 4314,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        4178
+      ],
+      [
+       "2026-12-31",
+       4314
       ]
      ]
     },
@@ -969,12 +1005,12 @@
    "destino": "Aruba",
    "nombre": "Secrets Baby Beach Aruba",
    "puntaje": 4.2,
-   "opiniones": 465,
+   "opiniones": 464,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-y-hoteles/secrets/aruba/baby-beach-aruba/?src=corp_lclb_google_seo_seaua&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChkIr7y1uNOZx_sHGg0vZy8xMXk3dDE0M2dkEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0iQc1pSKxQqJ-TDx7-UlM57QtyAMDfLq2EziBOEhbM6v2OhGfeAJXgTmpiyzzf89ZPTyHpC2mlhXQb_RihT1CaE5X7lbN56Ot5MiM33PZu7ZLUqbhL3RleI3XqbRlATCd1DHiULP_hijW=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjvfx0qAfc2EP41Fy2Irxl4ZJJAIiTNZZA-Y3lCKiRRNgZU_dOFTtEeOhdsIIEDzCESf6bddUpEw3yXLGu8Z8DXjxPDnebLwNF0bZ-epKCj3ih0qibkVVxl06BGVMSGnjkmIPlCgWUTZ35t=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 4893,
@@ -997,12 +1033,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 4780,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 4698,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        4780
+      ],
+      [
+       "2026-12-31",
+       4698
       ]
      ]
     },
@@ -1047,7 +1087,7 @@
    "ai": false,
    "link": "https://www.manchebo.com/?utm_source=google&utm_medium=organic&utm_campaign=business-listing",
    "token": "ChcIoqutgdDf2LIRGgsvZy8xdmM2ZmZfcxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxMOAreH-vfFAlArZDALO6JtaR_EbHE3jiNL6BPGGNgNo_GllYKtsP69Kf6CYd_TTHuFmfUC59-iq4Sbh_oz_d5E4qwHkQuB6i8ESL1VmbF6MvlDQbfvM8hX2evHh4sCqFS7Pa=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOsQdvM-_cTOiANyOieCcra9NEWwJu4poxDZFrW4ZP_yurly4_u6BkkMdiOa9SOyvhAylqgjPBtl_ntDEdATCmoofZwL4GIumgDlFJXYHm3zqnUIPGttYDAhaY8SFV3YeJ1UoH=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 4139,
@@ -1070,12 +1110,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3665,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 3997,
+     "visto": "2026-12-31T06:34:00Z",
      "historia": [
       [
        "2026-12-29",
        3665
+      ],
+      [
+       "2026-12-31",
+       3997
       ]
      ]
     },
@@ -1115,12 +1159,12 @@
    "destino": "San Andrés",
    "nombre": "Grand Sirenis San Andrés",
    "puntaje": 4.7,
-   "opiniones": 2429,
+   "opiniones": 2430,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.sirenishotels.com/hoteles-san-andres/grand-sirenis-san-andres/?utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness&partner=9093",
    "token": "ChkI69__lfCGt_IcGg0vZy8xMWdieDkyeW1sEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3Xoud367Rvh_HQeA34Dgoj1PVIaGlo_9ZHozKTL5jjO52d5bZ_Igjw2r7pcHLfNBoA2w-wDh3wI-N43zb80y4FFH_OOsYeO0QWx_qcLobikzM43CF__4cH5YAZ1EvdTMJw11ziQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7lZ-ltSOHrqBoJ-cEfQIGzBEo85JaPNk1ldmNGC05WoD4hwT-qNcY73EHckOLLRFOqFFDzV5W1ddo7tnE7JbfsLvNoH9BOJ6ObBQ7AnnTBCCPSxQeAOVVCa3OqOCGMpQPNrb5RA=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2448,
@@ -1147,12 +1191,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 3504,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 3444,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        3504
+      ],
+      [
+       "2026-12-31",
+       3444
       ]
      ]
     },
@@ -1192,12 +1240,12 @@
    "destino": "San Andrés",
    "nombre": "Hotel Arena Blanca",
    "puntaje": 4.5,
-   "opiniones": 2035,
+   "opiniones": 2036,
    "estrellas": 4,
    "ai": false,
    "link": "http://hotelarenablanca.com.co/",
    "token": "ChgI9KrWzKyO-4kXGgwvZy8xaGMzYzUyX2cQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHKxqaY7Hxa6jAKGJf8Fe0o9fbeyTZ9uBbEtTRXpoz7OaZJ-HSuJLAaKm7iphEtQj9b4j3L_uu8Vu4LfaD742OHaHE0-TsAkbGMFrNxKXw0jXiBkfvGgYFh8QR_kthW46oB-mi=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhA-1PgLFcmy7qEmJ_PW95IdVPwh2NDtLIip9t9Rky74r1NN0oeTKKsRv5MGJ8f8GEcOgpJoD2l4ArOgNdAgFQqIM2cEJmTztNgbNHEihFG_cwoLV3R7ELZ9cv8NMjWhT39IHI4=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1598,
@@ -1224,12 +1272,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1598,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 1597,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1598
+      ],
+      [
+       "2026-12-31",
+       1597
       ]
      ]
     }
@@ -1239,12 +1291,12 @@
    "destino": "San Andrés",
    "nombre": "Decameron Marazul, A Ramada All Inclusive",
    "puntaje": 4.2,
-   "opiniones": 4146,
+   "opiniones": 4147,
    "estrellas": 3,
    "ai": true,
    "link": "https://www.decameron.com/es/hoteles/san-andres-islas/decameron-marazul/?partner=8945&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
    "token": "ChkIw6eqnY78tMjZARoML2cvMTJ2cmdrbXI1EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFnE4YP2pZ-B-YkdL6eTqPT64mFOAHmHc_Ou2ibv61zagEF3S0k0gvtyWqqQVnmOeD0d6EwUZG8rdkJyUqgczeUtlDBpKqJoTTpGwE14R-eRQifrdEuOD4UtJ-kAd5oTrCXcCuNw=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2_kpZDP2-6J3WUHzdoiCV1gbGlziJBhNpm5v_59XHNmmsfHqQqG7iU71irnswyivepJpiFGOqL7IRGTctVYTZMd2FjbyMsRwh3hUZvEwxzMNQxR-hoGNgsWNCTnMY3gjRB7rOpQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1442,
@@ -1271,12 +1323,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1281,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 1338,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1281
+      ],
+      [
+       "2026-12-31",
+       1338
       ]
      ]
     },
@@ -1316,12 +1372,12 @@
    "destino": "San Andrés",
    "nombre": "Hotel Sol Caribe Campo · Todo Incluido",
    "puntaje": 4.5,
-   "opiniones": 2105,
+   "opiniones": 2109,
    "estrellas": null,
    "ai": true,
    "link": "https://www.solarhoteles.com/es/hoteles/colombia/isla-san-andres/sol-caribe-campo/?partner=6631&utm_source=google&utm_medium=gmb&utm_campaign=web_link",
    "token": "ChkIgcPy2sGUnfRlGg0vZy8xMWMzMTBtOHF6EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD3o45YIR9dQrCW5ohwVNhyZYQZQbdrgNYyIdN4J--38F-TRgEfi3WsmzgvTaHRgpd9AZtYrr6ife3m3HsUYL46MuwMqtJFP-ees23SbgFBo58Yx384xITW8IPOTHzkdQvugOw_kyQF3zfa3D10LmGiENVnoBfH8N4PCtu0LdHnHRXY2wf2E5R8Mg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABwqc1qH0-x0tKyJxRuH-5upqqDoLZaj0EWt376sLmUb8toz65PghM3L_pTApXp5DM3dSWG2yX4_CuR3A_TPO6lMlIEREkFJmcPedUOI9o8ECQrCDQE1F0HUq9fsrisErS1A12-r3naD8IAeCjOEoXwge3tNtSv3o7y_vzShlcd1-9Ai3Gc2vm-CQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1638,
@@ -1344,12 +1400,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1631,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 2741,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1631
+      ],
+      [
+       "2026-12-31",
+       2741
       ]
      ]
     },
@@ -1379,7 +1439,7 @@
    "destino": "San Andrés",
    "nombre": "Maryland Decameron Resort",
    "puntaje": 4.3,
-   "opiniones": 2087,
+   "opiniones": 2088,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.decameron.com/es/hoteles/san-andres-islas/decameron-maryland/?partner=8945&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
@@ -1411,12 +1471,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1434,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 1358,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1434
+      ],
+      [
+       "2026-12-31",
+       1358
       ]
      ]
     },
@@ -1488,12 +1552,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2001,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 2072,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        2001
+      ],
+      [
+       "2026-12-31",
+       2072
       ]
      ]
     },
@@ -3880,12 +3948,12 @@
    "destino": "San Andrés",
    "nombre": "Decameron Isleño, A Trademark All Inclusive",
    "puntaje": 4.2,
-   "opiniones": 7947,
+   "opiniones": 7949,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.decameron.com/es/hoteles/san-andres-islas/decameron-isleno/?partner=8945&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
    "token": "ChoIh5r33u663Z37ARoNL2cvMTFjbXlndDYzYhAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpAxKBWotyQvleNg4PJ9vva89TftgrgNTydCshVTodliuwelH4dNMMlBS5quTXkaWlryTSPQsVDrhWbecohy6SzPyM_ggzCxbADfBJ7JA7zbG2DYAHZdEPsSjMVrctl_p-8kNu7w=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCJSwm3ZoR92F8DAQR9L4r7LeYy3SNYwsgukAXF8U0ln3vShChiNsayjkQfj2icIXGMOlNjL3JXokM1kqWhFNF5VWAmyAmFOCWsAFv-DewgadVQOolGdvDPWOURMXroli9k5x0LA=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 1841,
@@ -3902,12 +3970,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1776,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 1812,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1776
+      ],
+      [
+       "2026-12-31",
+       1812
       ]
      ]
     },
@@ -3947,12 +4019,12 @@
    "destino": "San Andrés",
    "nombre": "Hotel Sol Caribe San Andrés · Todo Incluido",
    "puntaje": 4.4,
-   "opiniones": 4264,
+   "opiniones": 4266,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.solarhoteles.com/es/hoteles/colombia/isla-san-andres/sol-caribe-san-andres/?partner=6631&utm_source=google&utm_medium=gmb&utm_campaign=web_link",
    "token": "ChoI2Yfk29eYrJ2uARoNL2cvMTFjbGhwXzd5ehAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSyjFNZ_-qVCosAt9YQWrdo7A4aDb5R7imRdkJEEjWoEL3aiBgP070z6hi31q_CCZxX3bGy9-dUfCWaFcnQBiRjN2dcEjqzs75Ntt2NygQt3pQUbclP3a1WP2KJF_GLGnku8kq=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSanRBTtoCxHUd8SODco7_VwoqZpb-y4r8fhRCVizqOkq-fHemzYcfbMQQ6b-yKG65P57U4xlGU-_ESboawrOV5zg9vu6DmTGo4xlI3bVUJtQHz2aW3BNbn-qxG66aIAJD8916=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 1610,
@@ -3969,12 +4041,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1610,
-     "visto": "2026-12-29T16:41:47Z",
+     "total": 1659,
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
        1610
+      ],
+      [
+       "2026-12-31",
+       1659
       ]
      ]
     },
@@ -4014,7 +4090,7 @@
    "destino": "San Andrés",
    "nombre": "Decameron San Luis, A Ramada All Inclusive",
    "puntaje": 4.1,
-   "opiniones": 6744,
+   "opiniones": 6745,
    "estrellas": 3,
    "ai": true,
    "link": "https://www.decameron.com/es/hoteles/san-andres-islas/decameron-san-luis/?partner=8945&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
@@ -4037,7 +4113,7 @@
     },
     "2027-09-11|7": {
      "total": 1378,
-     "visto": "2026-12-29T16:41:47Z",
+     "visto": "2026-12-31T06:34:02Z",
      "historia": [
       [
        "2026-12-29",
@@ -5505,14 +5581,14 @@
    "ok": "2026-12-30T19:38:06Z"
   },
   "Aruba|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:47Z",
+   "intento": "2026-12-31T06:34:00Z",
    "error": null,
-   "ok": "2026-12-29T16:41:47Z"
+   "ok": "2026-12-31T06:34:00Z"
   },
   "San Andrés|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:47Z",
+   "intento": "2026-12-31T06:34:02Z",
    "error": null,
-   "ok": "2026-12-29T16:41:47Z"
+   "ok": "2026-12-31T06:34:02Z"
   },
   "Miami|2027-09-11|7": {
    "intento": "2026-12-29T16:41:47Z",
@@ -5646,5 +5722,5 @@
   "Cancún",
   "Bayahibe"
  ],
- "actualizado": "2026-12-30T19:38:08Z"
+ "actualizado": "2026-12-31T06:34:03Z"
 }
