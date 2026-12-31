@@ -1601,12 +1601,12 @@
    "destino": "Punta Cana",
    "nombre": "Grand Sirenis Punta Cana Resort",
    "puntaje": 4.7,
-   "opiniones": 28997,
+   "opiniones": 29030,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.sirenishotels.com/en/punta-cana-hotels/grand-sirenis-punta-cana-resort/?utm_source=google&utm_medium=organic&utm_campaign=MyBusiness&partner=9093",
    "token": "ChcIoqj-t_WssZYMGgsvZy8xdmw5c2syMhAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiH9I0UKutysOGqFhaT4P5SLxx4w5IiBkD_DFDLUctWLquY7hc7_VRAXkuJiO931zkOCX3ZXrU-M1F-1AApEYqu56mOunOfm-BgmnLjf-7kcd5rkY0hG9X8hB0ceLiuW4rLOPaStQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgT_SS0AtsE50qIYuCsp1fDLS3WmE0OK6ttk8P1ctpPjoU6hq1IxP_xhphURb78PHxVm71NGKqDR4gQ1FuXWj6aEkF6HmMSbsQgPfwPVf-nU-JLCO65uqujd1k7lHYK03u0UpRcgw=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1946,
@@ -1627,6 +1627,16 @@
        2581
       ]
      ]
+    },
+    "2027-09-11|7": {
+     "total": 1493,
+     "visto": "2026-12-31T19:55:10Z",
+     "historia": [
+      [
+       "2026-12-31",
+       1493
+      ]
+     ]
     }
    }
   },
@@ -1634,12 +1644,12 @@
    "destino": "Punta Cana",
    "nombre": "Meliá Caribe Beach Resort",
    "puntaje": 4.7,
-   "opiniones": 40260,
+   "opiniones": 40282,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.melia.com/en/hotels/dominican-republic/punta-cana/melia-caribe-beach-resort?utm_campaign=google&utm_content=5918&utm_medium=organic&utm_source=directories",
    "token": "ChoIyZT93KjK6KykARoNL2cvMTFjbWR0Z3hjdhAB",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACcI34m8G9iIs5uHswlwZIXdEc5GvSM3-njpZ4pKTBqd2Dr9wk96mMpaQJ-zs-KipsBoq_Wbf2kv4cHoxX8swKuF_Pv4rKG28DEOqQrFbDaxlEQt5v1nt5cfsnrJBylXwYFrTNZlKx_pTbVUI0c_cP4FfOKDGCJYmIRa19ajn-gJdqIE0VVWYucVA=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADVZbZxmNopv5kqWT3RS9N8NyuoJuadlJXbkVu96dPZkn_WWdL7NS6OOqyekjA7RcH_DBbNol0egiyj5qFvuQ7jUJsUKHcGUxvJY4r8R9rjSZMC193GIbETBJ2CbSDdnwMZnirveWCNBKGevdCVuKAw8J8RkzGc7DFClwyrce-f83pKnApnwJWPQw=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1624,
@@ -1667,7 +1677,7 @@
     },
     "2027-09-11|7": {
      "total": 1358,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -1711,12 +1721,12 @@
    "destino": "Punta Cana",
    "nombre": "Royalton Punta Cana, An Autograph Collection All-Inclusive Resort & Casino",
    "puntaje": 4.3,
-   "opiniones": 8712,
+   "opiniones": 8714,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.royaltonresorts.com/resorts/punta-cana-resort-casino",
    "token": "ChkI8IDO4aebtsKfARoML2cvMTJsbDQ0Z3RmEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhHRQ7VTt7x4N6go-EghdRPuhE6KufPWWW4XGAVJQ4oBaDTAZ23w-IyaYKVpbjpCN9x_tiUfgeeyESADkxljMclJeAhIuufCjbPBY_cb8Rpo5ExN-eTV45gCq2uxo0M3rTk2BVZkd6tDfw=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiP-l-rAyYpcAh1DrCCgF6XA2GUD9vbVQ3Ni60Pc1-0znXIjAu6U8RGX7te9OGS3m_wz_-04jA4jNqEYAqT6x5HrKhrrnK-u1C7wW2ZGmtJ7cped3bnOn-HERy25fP3F93OyNGCsudNd48=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1624,
@@ -1730,7 +1740,7 @@
     },
     "2027-09-11|7": {
      "total": 1393,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -1774,12 +1784,12 @@
    "destino": "Punta Cana",
    "nombre": "Excellence El Carmen",
    "puntaje": 4.9,
-   "opiniones": 21867,
+   "opiniones": 21869,
    "estrellas": 5,
    "ai": true,
    "link": "https://a2.adform.net/C/?bn=46366222;cpdir=https://www.excellenceresorts.com/punta-cana/excellence-carmen-punta-cana/?partner=5830&utm_medium=gmb&utm_source=google&utm_campaign=gmb-xec",
    "token": "ChkIgpDfnoLA2a4VGg0vZy8xMWMxd3podHM3EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjb_-HXh_sQ4jcEUiYZx72jFUmNECZ6ekgqXkKAWSLwFYGQq7EuH5VD_Qe5b7JZ8Tdph8nk8tisMZVWcFfiStIlTS7XHxwPEI5La4udVCX8_CwDbes9DV7TzzJR3aZLWMsbHxUKxQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvSDJf4IMPy7OGPvbUkPNX3DFNvRGm8m1WYb4niOanYA91EjhA9wl0tBUO2VwBqxmqHobMMZWjiZtAlRMlcG-H0AyXrDhHnD8GjYUgPdYCLS-AUyE_dYJe4J58E5DS5TIF4ptxlQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2709,
@@ -1792,12 +1802,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2436,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2429,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        2436
+      ],
+      [
+       "2026-12-31",
+       2429
       ]
      ]
     }
@@ -1807,12 +1821,12 @@
    "destino": "Punta Cana",
    "nombre": "Excellence Punta Cana",
    "puntaje": 4.9,
-   "opiniones": 24568,
+   "opiniones": 24570,
    "estrellas": 5,
    "ai": false,
    "link": "https://a2.adform.net/C/?bn=46366223;cpdir=https://www.excellenceresorts.com/punta-cana/excellence-punta-cana/?partner=5830&utm_medium=gmb&utm_source=google&utm_campaign=gmb-xpc",
    "token": "ChgI5IyzjM7gmI_NARoLL2cvMXRnbmJudDgQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADNhJD3K8E9mmdoBbW_Jc5R6MjgmxPh6E0KAcIi_phW8oHVRB1oMVZlrTOdIJZ4fmyBgbRgBNhEszzjFiblGH6OXhvcNQE-A-oO-sP2PQt7j41DcxNZw1hmqtSn61yCVfDZrhPStXwPR07m42t3trln_ClEeIzglD778ToQEn_hbs6oWVD84JTS=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAA9N-yS3EU_pd22Pzqm685uOcXMdlV-EWppKi2Ysa7PaXIr3j8jlZGvv3O6QAmCRXVhy3UzzrJe0foxwxTL9GrFLMjd3hvpcdqD2LboV6TVJYp1VnQh-b8KnfL02wHcEo_Kvp0zYaC6yHNNmtuyaOi0es0QmW34otoLULGE0N5gxVr8Zk5oHNtJ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2394,
@@ -1839,12 +1853,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2051,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2247,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        2051
+      ],
+      [
+       "2026-12-31",
+       2247
       ]
      ]
     },
@@ -1930,13 +1948,13 @@
   "Punta Cana|Serenade All Suites, Adults Only Resort": {
    "destino": "Punta Cana",
    "nombre": "Serenade All Suites, Adults Only Resort",
-   "puntaje": 4.7,
-   "opiniones": 5787,
+   "puntaje": 4.8,
+   "opiniones": 5803,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.serenadeallsuites.com/?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local&utm_id=serenade-all-suites",
    "token": "ChkInbOqorHiuap1Gg0vZy8xMXM3NXh6OWxoEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlsaY23yo2dSNQ9IS0HSvbkJ18gBMQ5-faAOCXxr42IU3I0KBCrfdcCSUW11AyLM0BbuEOObE2lHm4blvL9wa3l68bFN9KCR_EsykpJXymJ63HmsaouSCFiAPR8bShnfmim6M=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiD74vs85MfczcyfDXV8cpmRLImJCarfVJLmKXVwhRlIfOwViZly8fFkWTcSy2fJOW6QmpkopE43mR4vK-8MgWY8VxmI0xkHULDOsCXgRg5D5kLvjFPyHtxTPuphydWJ-O7BrI=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1661,
@@ -1963,12 +1981,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1226,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1187,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        1226
+      ],
+      [
+       "2026-12-31",
+       1187
       ]
      ]
     },
@@ -2008,12 +2030,12 @@
    "destino": "Punta Cana",
    "nombre": "Lopesan Costa Bávaro Resort, Spa & Casino",
    "puntaje": 4.9,
-   "opiniones": 66930,
+   "opiniones": 66993,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.lopesan.com/es/hoteles/republica-dominicana/punta-cana/playa-bavaro/costa-bavaro?partner=5908&utm_source=gmb&utm_medium=organic&ept-publisher=googlemybusiness&ept-name=my-business-google-organico-googlemybusiness",
    "token": "ChoIm8q0opSC29P2ARoNL2cvMTFoZDZ6ZnQ0XxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgxb0Wd1i9gFFy5RXySP7o2JMGJsBAVh1ZwGsJ7MhwEERtZ6pdtjLFHYY2vDpjbyRdY943ljMZJnrPjWLnZKOJXUJZlwTXivoe1Xi9t-Pl6ombJHz4XtEcf_oxHp5JPiZZnDLSWag=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCvvedf1QR8cNjGJTfL8wRr_1c4pOgzg_HAvXRFRPxk4CLkdOfixABcXcXlNU7FOkONEoRfY95PUJmiYIWg-KG-m1dxSs4xAUBuVW5Am58-6FrcJLrPiHL3X3ROSa3lcnGE8tnTg=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2957,
@@ -2036,12 +2058,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2426,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2438,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        2426
+      ],
+      [
+       "2026-12-31",
+       2438
       ]
      ]
     }
@@ -2051,12 +2077,12 @@
    "destino": "Punta Cana",
    "nombre": "Secrets Royal Beach Punta Cana",
    "puntaje": 4.4,
-   "opiniones": 4755,
+   "opiniones": 4756,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/secrets/dominican-republic/royal-beach-punta-cana/?src=corp_lclb_google_seo_serpc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChgI9svRnZn1nqPFARoLL2cvMXZfejVjazMQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgunk-RcLk7oLVlBZ50P1ywTGAxQNPpfcyo97vLUdB1j2TRvju5iuprASIw2jiU7fFoaN5YxKRojYg6GQA_ZqzLZLH3Vk8NU21H9GthHYQLb-V0Bju-RoWfutBXHeN3_CEYqRFyF1A5DIU=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh64lbxcMeVIgnTfRJCWXe19E4-kozlt0I2EZOycW7rqwyY7kcJVmJxNoaPry8clKzOKOQeyfrdHZYRtIkvdjzwk9h_CenkaePvXvwYNZziA2HBqFGgxYJ5CsTB2ocUSSxux3Lv9NN_kL0=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2464,
@@ -2084,7 +2110,7 @@
     },
     "2027-09-11|7": {
      "total": 2394,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -2161,12 +2187,12 @@
    "destino": "Punta Cana",
    "nombre": "Ocean Blue & Sand",
    "puntaje": 4.6,
-   "opiniones": 19732,
+   "opiniones": 19754,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.oceanhotels.com/en/punta-cana-hotels/ocean-blue-sand?utm_source=google_my_business&utm_medium=boton_sitio_web&utm_campaign=obs",
    "token": "ChcIg5O4joyEyfd1GgsvZy8xdHZ0Y2RjNBAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5c0etkLCAoumoA6EupPmysPcsNqPoBBFXF9CWHc3NssLgFy11P5I_MSBqfn3GIX4_o6MQhUVc9emRGyJqNzUkKsGpkkUI9f5vkLRzYh9TiYrlDdV2mP7F74DliR-ll0u3fRJ70g=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_KMFDnAYhdEmm2ldPbKllRZpHxUgU3pBIZz88TYMh34oI9O0Qnlwr9i5sd8IhZ2laDxWrX9oG79WyfqfXwZhnij65eHeqGT4Tm7BetzebGntd69EF921VmfexC5Zg3w16ORr3jA=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1465,
@@ -2190,7 +2216,7 @@
     },
     "2027-09-11|7": {
      "total": 1317,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -2224,12 +2250,12 @@
    "destino": "Punta Cana",
    "nombre": "Majestic Colonial Punta Cana",
    "puntaje": 4.8,
-   "opiniones": 26747,
+   "opiniones": 26764,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.majestic-resorts.com/punta-cana/resorts/majestic-colonial-punta-cana?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=majesticcolonialpuntacana",
    "token": "ChgI4uO78fGq1qkhGgwvZy8xaG0ybHI1OXYQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHxAdTMAkIQrOkkHbMBzYzfS_Dm4YgMRSorhlBlzt-TksN5qw-T4D7VD8MGwOWhpSc8Eykmqsaa-KzeLKLvcukzMWqj5hXxsiraDtqFcG9KZw32R7XIVvnA3zeOTwWY5bwqE0=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJd3SDEA8V18mkSy6ben_yVTR3TqTIa5sLZR6xNGUCq1JaxO8VK3xtixNYJJKRloPZnBVUrhWzkcSZZazxbWj2CSif5TVscb1QKF73On9M_bFYvY25UFLzo8DgDPopwnzyf5o=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2138,
@@ -2256,12 +2282,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1750,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1836,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        1750
+      ],
+      [
+       "2026-12-31",
+       1836
       ]
      ]
     },
@@ -2291,12 +2321,12 @@
    "destino": "Punta Cana",
    "nombre": "Nickelodeon Hotels & Resorts Punta Cana",
    "puntaje": 4.7,
-   "opiniones": 25195,
+   "opiniones": 25221,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.karismahotels.com/nickelodeon-hotels-resorts/punta-cana?utm_source=google&utm_medium=organic&utm_campaign=gmb&y_source=1_MTU2ODM1NjAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
    "token": "ChkIt5793puAks1MGg0vZy8xMWNycjlid3huEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXqlhw2qYW1n4depTOBWdRM6fsqO4BPFGpoZHh2BOc0Qt5wK8WanHbLzxavVAmhmFdo2ny44csJyPgoiYkvGtp6vTXLzDKJFJBbJ3YV-W6xGk8idsq5qYM7-gDCA-ZlBVbisOnaxNhDzo=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoelgoldWvzuIbd8WYAB670HVT47ki8VzZ-ul1FStoi5XjcbypSKAl8IG5Lo9-xIXjOxboRBeKcLsxjIp2jlzMmAqU1zNj7hhd2intsqY7wOP9gOOHh9quKF8JYP9Ncq2HOV83OjZnrPo=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1904,
@@ -2319,12 +2349,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1821,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1811,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        1821
+      ],
+      [
+       "2026-12-31",
+       1811
       ]
      ]
     },
@@ -2344,12 +2378,12 @@
    "destino": "Punta Cana",
    "nombre": "Majestic Mirage Punta Cana",
    "puntaje": 4.8,
-   "opiniones": 22121,
+   "opiniones": 22132,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.majestic-resorts.com/punta-cana/resorts/majestic-mirage-punta-cana-all-suite-resort?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=majesticmiragepuntacana",
    "token": "ChkIjNmQ6d2itMkkGg0vZy8xMWdmZ3FmaHRkEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJxk0fFEWyGM8tD_SiT2m0J38UU9vVsqzabg-jGFU8QjpQ2cGlTYJAXt7PD0UqrqDxcsVL3HLKzk8trQxQCoLnaTS7l3bxoMuy-ss2B91AE7Z_erwk5oWdQUkUVy6DLQUXKUY=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBEf1Fhl-l2tm5CFoDh3pF5hCsoif8NtMk8onpxsHfdEtWPelJ5FEYJvFk71bOvOujvnndej5w_jU3irSN_cpFrlTDHiFmcCsv2S7XDRE9sM03X2RUs94ry-B9DlUbd4RZuuQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2552,
@@ -2362,12 +2396,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2264,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2344,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        2264
+      ],
+      [
+       "2026-12-31",
+       2344
       ]
      ]
     },
@@ -2430,7 +2468,7 @@
    "destino": "Punta Cana",
    "nombre": "Hotel Riu Palace Punta Cana",
    "puntaje": 4.4,
-   "opiniones": 8424,
+   "opiniones": 8425,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.riu.com/en/hotel/dominican-republic/punta-cana/hotel-riu-palace-punta-cana?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=XPC",
@@ -2462,12 +2500,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1443,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1568,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        1443
+      ],
+      [
+       "2026-12-31",
+       1568
       ]
      ]
     },
@@ -2497,7 +2539,7 @@
    "destino": "Punta Cana",
    "nombre": "Dreams Onyx Resort & Spa",
    "puntaje": 4.4,
-   "opiniones": 5967,
+   "opiniones": 5969,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/dreams/dominican-republic/onyx-resort-spa/?src=corp_lclb_google_seo_dropc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
@@ -2516,7 +2558,7 @@
     },
     "2027-09-11|7": {
      "total": 1841,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -2550,12 +2592,12 @@
    "destino": "Punta Cana",
    "nombre": "Finest Punta Cana",
    "puntaje": 4.8,
-   "opiniones": 13432,
+   "opiniones": 13433,
    "estrellas": 5,
    "ai": true,
    "link": "https://a2.adform.net/C/?bn=46366217;cpdir=https://www.finestresorts.com/punta-cana/finest-punta-cana/?partner=5830&utm_medium=gmb&utm_source=google&utm_campaign=gmb-fpc",
    "token": "ChkI4qyq4LK_lYMTGg0vZy8xMWhfX2wxcDF3EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAd1vRXRm-80R54K21yPUgYSrd-iyfeQKRdHUr7O5VuliDXo4x-yVV_vCENm-ay7d7CF8NJ4wMVW1xGe291dRyFW26Cra0pALuDYiAu8M4XlqANCuIa0-Zm4C87yvOCmRDwzfocL1bcPM4Zqn4zuoOT02ozoPk0Q0ztXxVS3RCPBy9hJt8JFBQzxg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACgwNpe4F5HZ1bmnwS18hDumaVskVS-W7U0vukkLIZtCteG42rKg-fGYEjCuENyOA-letCwB7tcFPESXXYNMvx58RYSrFsQVZy5PPha2IV_C3GrQcK8ViEq1g5V4iqAPsiAPaodzOCQGXGih0T64FLPpR2aRLTmh-0yGnA-fxtsHtaOlxzoF1FeXQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 3152,
@@ -2579,7 +2621,7 @@
     },
     "2027-09-11|7": {
      "total": 2304,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -4200,7 +4242,7 @@
    "destino": "Punta Cana",
    "nombre": "Meliá Punta Cana Beach Wellness Inclusive - Adults only",
    "puntaje": 4.9,
-   "opiniones": 34377,
+   "opiniones": 34424,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.melia.com/en/hotels/dominican-republic/punta-cana/melia-punta-cana-beach-resort?utm_campaign=google&utm_content=5917&utm_medium=organic&utm_source=directories",
@@ -4223,7 +4265,7 @@
     },
     "2027-09-11|7": {
      "total": 1547,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
@@ -4331,12 +4373,12 @@
    "destino": "Punta Cana",
    "nombre": "Hotel Riu Republica",
    "puntaje": 4.2,
-   "opiniones": 14050,
+   "opiniones": 14057,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.riu.com/en/hotel/dominican-republic/punta-cana/hotel-riu-republica?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=REP",
    "token": "ChoI347esbSMz4qQARoNL2cvMTFjamhfMHBwXxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVltK5cJPXYjbeULcOU-4-PbfH53ZJj9GTCaa_l4evmAJ-CMY6-NLY_EAdQeNNN8nESwbZ7wBmW5mftZfqe9RMaU1mpUYxUCsbFjn8Nujt9mSFsi3bm6oXS6R9yj45Uz4MjbpR=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjihbwJF5xkSx4j3UOhZv7cwXtY-3aN6k0UYZ1_UWdm6PX6zMA8ofYgnUuNzF-005W7worDDdUSKY6IrelFpAEaLl8EJofkL8Oa_ilLDOeD-bR3eRvX3lVvhV8HzObGvKKQwZ-w=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 1364,
@@ -4367,6 +4409,16 @@
        2141
       ]
      ]
+    },
+    "2027-09-11|7": {
+     "total": 1202,
+     "visto": "2026-12-31T19:55:10Z",
+     "historia": [
+      [
+       "2026-12-31",
+       1202
+      ]
+     ]
     }
    }
   },
@@ -4374,12 +4426,12 @@
    "destino": "Punta Cana",
    "nombre": "Serenade Punta Cana Beach & Spa Resort",
    "puntaje": 4.6,
-   "opiniones": 10379,
+   "opiniones": 10396,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.serenadepuntacana.com/?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local&utm_id=best-serenade",
    "token": "ChoIj6D644uUlYGZARoNL2cvMTFqMHNjNzFyehAB",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAB3bWs4jM9WOPg29ddtxghFaxXvOWAWJ93aQ64uRwPlJLJ0LDxiwVeEbxpxC2jivAriYthAcXt0PqJ27Bf7TO4_ttQCoCUNcca8gTOGiLTaZWfdERIfdj4fnzHE9doIl84jCSw2yi_mo2Dux0YbYlpNhdBhwtu_lp31W-JVnkPBNayRg-96LMvAZg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADTRexbdsMfSwYehyCMipFSmPquXoE92zsyDQca7BNKSJOXywnQiYJ_iyUl0BcUZVPNgo7nE1ezlHItGmw3bjOqDIXzk6uNlxUPKgFY7iOtgIrbl5opVLLfpnwnccnHDNiK3BjwSh-_vRy-DvKbArG7Fn3Q3DCXJNaJ13vIf8kjV9TDCEfZmEa8Hg=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 1309,
@@ -4392,12 +4444,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1121,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1119,
+     "visto": "2026-12-31T19:55:10Z",
      "historia": [
       [
        "2026-12-29",
        1121
+      ],
+      [
+       "2026-12-31",
+       1119
       ]
      ]
     },
@@ -5591,14 +5647,14 @@
    "ok": "2026-12-31T06:34:02Z"
   },
   "Miami|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:47Z",
+   "intento": "2026-12-31T19:55:08Z",
    "error": null,
-   "ok": "2026-12-29T16:41:47Z"
+   "ok": "2026-12-31T19:55:08Z"
   },
   "Punta Cana|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:48Z",
+   "intento": "2026-12-31T19:55:10Z",
    "error": null,
-   "ok": "2026-12-29T16:41:48Z"
+   "ok": "2026-12-31T19:55:10Z"
   },
   "Cancún|2027-09-11|7": {
    "intento": "2026-12-29T16:41:48Z",
@@ -5722,5 +5778,5 @@
   "Cancún",
   "Bayahibe"
  ],
- "actualizado": "2026-12-31T06:34:03Z"
+ "actualizado": "2026-12-31T19:55:11Z"
 }
