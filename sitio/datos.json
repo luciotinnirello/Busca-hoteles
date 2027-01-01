@@ -2645,12 +2645,12 @@
    "destino": "Cancún",
    "nombre": "Hilton Cancun Mar Caribe All-Inclusive Resort",
    "puntaje": 4.6,
-   "opiniones": 4409,
+   "opiniones": 4427,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.hilton.com/en/hotels/cunmchh-hilton-cancun-mar-caribe-all-inclusive-resort/?SEO_id=GMB-AMER-HH-CUNMCHH",
    "token": "ChkI1d-OjND_gpNgGg0vZy8xMXZidGY2OTlyEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiDfhQ--tsAkeAoDlHtCrft4wYBR9cu_4dc0Wk0QsG9tU90g9iuOxhYlQNc8NUV7QnKwo2cKYfl915UMYXlgb4U8_peFW2E8eNhE6qAYBwgIhS_n030L62OYo6lD8qnZhszPM9tuUlPaed=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjvz4KcXX3NZG6TgqsJVUxPhM6v3QjefTKZz_ZgN4dqCZbXam7kCaHIj4RAdGXAndGAuDGnO9pYXPHU8EzTuAIgA9Mz3qfcxl9rw_H3lNKMGGDEs052jjDFReU-1cpDsykykU14pnzI6ojO=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1841,
@@ -2681,6 +2681,16 @@
        3443
       ]
      ]
+    },
+    "2027-09-11|7": {
+     "total": 1970,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       1970
+      ]
+     ]
     }
    }
   },
@@ -2688,7 +2698,7 @@
    "destino": "Cancún",
    "nombre": "Grand Park Royal Cancún",
    "puntaje": 4.7,
-   "opiniones": 24700,
+   "opiniones": 24704,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.park-royalhotels.com/grand-park-royal-cancun.html?utm_medium=organic&utm_source=google&utm_campaign=google-my-business&utm_term=google-local&utm_id=parkroyal-grancancun",
@@ -2720,12 +2730,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1431,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1505,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1431
+      ],
+      [
+       "2027-01-01",
+       1505
       ]
      ]
     },
@@ -2765,12 +2779,12 @@
    "destino": "Cancún",
    "nombre": "Hotel Emporio Cancún optional All-Inclusive",
    "puntaje": 4.3,
-   "opiniones": 9073,
+   "opiniones": 9080,
    "estrellas": 4,
    "ai": false,
    "link": "https://hotelesemporio.com/hoteles/emporio-cancun/?partner=10956&utm_source=google&utm_medium=organic&utm_campaign=MyBusiness",
    "token": "ChgIs8bVrunR-N01GgwvZy8xcTYyOWtjdGIQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCvIP6Br2VISQygucwWZgdTehY3cjDj5E3z-msW-T6UFnLauxZS6bNgF8iBUrRZ8VoEDWiQ2_d4ffeoFZQiDFh043EvZ0c-QxGBpEX6gRNkcncqvVmzccdHwywJn2elxU4HHOg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAXZiTMDHmk-Qz3F2E6VyekxEHoVpNFxZYWSw-J0sFDKVN1W-haWYp6rj_T3Y_3XPiYcUviP5esqoFoKDlelogZV4sQzNcd10xP5X2CxjKfYTBLHNt4sux0s3olGfAhXs-UtPF=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 825,
@@ -2811,6 +2825,16 @@
        1019
       ]
      ]
+    },
+    "2027-09-11|7": {
+     "total": 728,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       728
+      ]
+     ]
     }
    }
   },
@@ -2818,12 +2842,12 @@
    "destino": "Cancún",
    "nombre": "Iberostar Selection Cancún",
    "puntaje": 4.7,
-   "opiniones": 31046,
+   "opiniones": 31054,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.iberostar.com/en/hotels/cancun/iberostar-selection-cancun/?utm_source=gmb&utm_medium=organic&utm_campaign=IBSVOL_AME_SEOLOC_GMB_NA_EN_DOM_DOM_PUJ_CUN_PULL_NA_NA_NA_NA_NA",
    "token": "ChgItYK8mpWcstZXGgwvZy8xMmhubjMxYjQQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD2D_x50W2Corep4i8Wu-fQcP7YHIslRvQShsqiI3E8WQ68o5iW55CO-irOgKle2UJytw-IIl4jasu8sEZ4O65f8MIacIc45q7ck2LXm6wblpDbtayiYu5lDCaJEQ3JV_VP67j9VXQ5NaTPdDWWT6Uznf11yk0AMppKv_AMJtqRZxUUVQJ7nTDo=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABVhrgkXZNVOxep8mc7JqUdQCW8corHaM85pzbEgFdd1159PCFLHohJ4JiUhdbGr4BWkw166ASSeOECa0vvw1rPgFa1hRTA5VTtQyd9lPn7gM4IQRgG1Fv2sqq3t3e_qhxkN7XUF-MujJvZOxufeehyvs9yjH6s-IV-kPvWvmthHB9gPZKVqfGU=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2410,
@@ -2847,7 +2871,7 @@
     },
     "2027-09-11|7": {
      "total": 2042,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
@@ -2954,12 +2978,12 @@
    "destino": "Cancún",
    "nombre": "Secrets Mirabel Cancun Resort & Spa",
    "puntaje": 4.7,
-   "opiniones": 1429,
+   "opiniones": 1439,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.hyatt.com/secrets/en-US/noecu-secrets-mirabel-cancun-resort-and-spa?src=corp_lclb_google_seo_noecu&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChkImZjShJTR9NUCGg0vZy8xMXhubjVzOGJ6EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2R2R-ESTPKg_q4S99GWb40wufowOmeU0z8Y3g12h20GKw4q96ZpWc188rSyIJbK22_3UhfBsXc7mdX8Ytkv6S_iy_1rRwvPTaoojAVDesmkgOmLDGsdOsUj_nRBbLEqK819BkGoQ4ZHQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhY1LfO3F6_YWO3E7hjv38MZEHAhR7VLpw6TWKSttaf2CVNTezmbWoyQx2uqhG7gLFv-GriABYNKhtShNLacwfF9HOpAAb94SH0gHSE1XI4_WOAZR8jt9PAuIhms836RM8poP6j-yETvKk=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2747,
@@ -2972,12 +2996,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2343,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2388,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        2343
+      ],
+      [
+       "2027-01-01",
+       2388
       ]
      ]
     },
@@ -2997,12 +3025,12 @@
    "destino": "Cancún",
    "nombre": "Hyatt Vivid Cancun",
    "puntaje": 4.3,
-   "opiniones": 3440,
+   "opiniones": 3449,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/hyatt-vivid/mexico/cancun/?src=corp_lclb_google_seo_drevc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChoI5-rVu6nRwa23ARoNL2cvMTFmbXFjZzM3MRAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbakMywU1-wWHTfp2GB1MhRXc_XKl2vH77MeDkvU9EvhOCPNEWfVCMqGwcKFbjLxKazHYmVwpElOeL3OcylbL4XNcB-7SqM5_7svtcXNVSeBZDgqmny8vmVcoX9i130bgQKWvr=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3ft4gK6Lun7S9ZAzKFP_0EcXhqTxwKUx5lmSjBtqFNQ8pD5hzebDP1U9hb6JOS_QF9m1teDjCQakwrUfPME6zZywI_Mf0QCWZ_vf62bjaamnbBg8GT7LSzifg5D2iFdNOQpoa=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1976,
@@ -3033,6 +3061,16 @@
        3650
       ]
      ]
+    },
+    "2027-09-11|7": {
+     "total": 1814,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       1814
+      ]
+     ]
     }
    }
   },
@@ -3040,12 +3078,12 @@
    "destino": "Cancún",
    "nombre": "Hard Rock Hotel Cancun",
    "puntaje": 4.7,
-   "opiniones": 30362,
+   "opiniones": 30381,
    "estrellas": 5,
    "ai": true,
    "link": "https://hotel.hardrock.com/cancun?utm_source=mybusiness&utm_medium=organic",
    "token": "ChkIoKPpxZmVoc7IARoML2cvMXE1Ym5qX3huEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJCynGiDL42JSIfcE7YnNiYhs2QgrSC79uB6zutod2GbMlfQC7IzI6dapTx_9OG-Zg4dqLUHDGkCCVv0vmlVFF__-hOFV10FQw0pBDTmmVRk13PPNB83otxNsiNdaFib6VTO9ykQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtVjcjJfZiDz769h7eU-9Tp40FMxTskyIcvCUbmSy4a_oE0MWu4lNc7_loImgfmA7lbISWK0nFDFgLkNP5sBrc533pJGeSZyzxn_GJa-evg5QtcGfFpzRN2yBuhWzaRpcsLzuBjw=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 3090,
@@ -3059,7 +3097,7 @@
     },
     "2027-09-11|7": {
      "total": 2473,
-     "visto": "2026-12-29T16:41:48Z",
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
@@ -3179,12 +3217,12 @@
    "destino": "Cancún",
    "nombre": "The Royal Sands by Holiday Inn Club Vacations",
    "puntaje": 4.5,
-   "opiniones": 5653,
+   "opiniones": 5657,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.holidayinnclub.com/explore-resorts/royal-sands-resort?utm_source=local&utm_medium=organic&utm_campaign=royal-sands-gmb-listing",
    "token": "ChcIr_Syutilx_MjGgsvZy8xdGgweW16NhAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifG5MG7JbSi1yy3DopKorqTfs3lFaOWtmVjqr5ML_YSJ8oKn4A_ZUq3vVbm8oTQVwSzah5vprpdu2GjnojKucIfmeZnGocySCalalqR7iQwRL_JXz5X8Kh5rwiWsOMcpIw3l_AwnpefhAo=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whdz0m9YMykXheEk1wU8hmUiEP4Axjdp0HcenGvKw5_yB6UhhdU4a5qjL9hgYWn9nRdV03RJDushac3pXb6KX8g_GUWM49N8pHmIVXfnz5NOM0qbe5ikwcFjuwWSNQkYM4itojUaHzAB3x1=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1657,
@@ -3211,12 +3249,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1563,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1395,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1563
+      ],
+      [
+       "2027-01-01",
+       1395
       ]
      ]
     },
@@ -3279,12 +3321,12 @@
    "destino": "Cancún",
    "nombre": "Hotel Riu Cancun",
    "puntaje": 4.4,
-   "opiniones": 11163,
+   "opiniones": 11164,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-cancun?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=CNC",
    "token": "ChgI7cS52uGqgr7WARoLL2cvMXRzXzdudHAQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzJ-_riES9wXZKUWtynDcOqjz_j3Aa45VFudDY4ULrDz-PLo1PV0R9guiRUceEu1g3kxQwAX__LA0fr-NWppUn5jLb2FhtH92RVrV_5bMqfb9f6HGDbBq3987TPLvTqCX-CGzgog=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wig5zcMPdCQvWA0b1q9c-FzQH5Z7Q5Klj99uvLSXYpeaPUX1dGoKizzAiMIMsZPLx2MqWvYsLgxhwazwzf6pEB7C87NJI4vpC_zmtHFOb11h8zmtH0vag-lRr2yKCaiWhDx_nM7NQ=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2440,
@@ -3307,12 +3349,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2160,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2163,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        2160
+      ],
+      [
+       "2027-01-01",
+       2163
       ]
      ]
     },
@@ -3375,12 +3421,12 @@
    "destino": "Cancún",
    "nombre": "Hotel Riu Caribe",
    "puntaje": 4.4,
-   "opiniones": 10031,
+   "opiniones": 10037,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.riu.com/en/hotel/mexico/cancun/hotel-riu-caribe?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=CRB",
    "token": "ChoIltaqkf3SoOTLARoNL2cvMTFiYnJucjdkeBAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZhD94diASj7BAjyvh8BmzMlUoNROkX-iI1KnpkmotaBiraTbkMHn3VmOmRb_BnqpMmG79CAF5luqVvARlgfr-aKB8Pn6YXwNVvA5Xj9KGKMIxInKfFB_pL3hOG8FzwzLJmLBfpQ=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWodDmFhm0s8Rzo8lS6uxpO5xFYrRxfCYEFT0f-2jhUnpO5_2rVogRdz8cEvhfF5EPxlZSpqxsAubTC7V7UF4whzBeKSHkgYTXverDU94gtXYtHoxKtdmQ5u6tmcLRw8O6Yr96lg=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2503,
@@ -3407,12 +3453,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1954,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1916,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1954
+      ],
+      [
+       "2027-01-01",
+       1916
       ]
      ]
     },
@@ -3455,12 +3505,12 @@
    "destino": "Cancún",
    "nombre": "Occidental Costa Cancún",
    "puntaje": 4.4,
-   "opiniones": 11495,
+   "opiniones": 11505,
    "estrellas": 4,
    "ai": false,
    "link": "https://www.barcelo.com/es-mx/occidental-costa-cancun/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7378",
    "token": "ChgIjfy4zILjo4jsARoLL2cvMXRmZDgwc2QQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1q8g-ve16IcyPKEmjNQvzHktrWofG7niSTMxqpslHGk0DB3D6Dayn8cUmVKeyTolCiQ5K0jlXvEbD1i4IWBQGvtmJXWlbQOobSklwRABRZ8Vm10tcpe-eEAWreys_ffEI9P2cMx0AVmna=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCSzYOVJm0gFW1Ld2-8v4NkqBiv0F9DW2BZ_sIyZNOnuyxe2I6cLiArHxhhE4swx7-zBe5VXjcJpB_ClkOEjYVuCUAy72kYmnJHlnJulKKaVqbDX6grezrWqeQmzy_rO9V5HSYIuoeWTks=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1167,
@@ -3483,12 +3533,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1080,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1016,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1080
+      ],
+      [
+       "2027-01-01",
+       1016
       ]
      ]
     },
@@ -3528,12 +3582,12 @@
    "destino": "Cancún",
    "nombre": "Dreams Sands Cancun Resort & Spa",
    "puntaje": 4.3,
-   "opiniones": 8627,
+   "opiniones": 8628,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.hyatt.com/dreams/en-US/dresc-dreams-sands-cancun?src=corp_lclb_google_seo_dresc&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChgI39v3lpK70syCARoLL2cvMXRnZnFrZmsQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPOzF2xMgqilIEW0w3VQWGQh3a4mbFHkIMpX0oc9M5LOiFZFs1HjIPInclb2Y6_B_Stjb-SIz9tf3SoOJYyHwhjAsXdg3IrLpL29SxGjMrjfFupw1GVgFZ3nwGhBo-5MTAdF0=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whrh4KCqd07zO9S8DLf2mKFUyOzDr6tq3tEpHX7wRFHymUgRNHQGDymBbRrkcrqS7SYl8TqgVkyZyXFyd-ykYLimv5MwbrAkE2fPmIw28EXkITPtQYdTQeIp0jbuFhSNWusmW0=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 1929,
@@ -3560,12 +3614,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1780,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1851,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1780
+      ],
+      [
+       "2027-01-01",
+       1851
       ]
      ]
     },
@@ -3605,12 +3663,12 @@
    "destino": "Bayahibe",
    "nombre": "Iberostar Selection Hacienda Dominicus",
    "puntaje": 4.8,
-   "opiniones": 21855,
+   "opiniones": 21860,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.iberostar.com/en/hotels/bayahibe/iberostar-selection-hacienda-dominicus/?utm_source=gmb&utm_medium=organic&utm_campaign=IBSVOL_AME_SEOLOC_GMB_NA_EN_ESP_BAL_PMI_JAR_PULL_NA_NA_NA_NA_NA",
    "token": "ChgI-paapISHvrrBARoLL2cvMXRkZ3F3cXIQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whrw6nC9xZSt1YU3G-W1pfBpQoGUFaFikAdu2y520SVFYqRmvkMGwNyRaXVpA34wkZDLHYmMlPNhN_3_YDKemYw8KDXMgy3kowSyXYh0tUcswNHv3DQ5iDbi7CxpeUkIqZSR9_G=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVBCKjYD6-DMafW9fJskaFSVS9LZ2P5nvfFDSN4wLheRy2sclm4FWJkqNJptOH2oYnNuG876DLaieIBcSI1uApXhIh2d_o-0kWSF4W4mRgE6mGqZW2umdyVVL2_62Hakr4lyus=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 3521,
@@ -3637,12 +3695,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2130,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2115,
+     "visto": "2027-01-01T07:02:52Z",
      "historia": [
       [
        "2026-12-29",
        2130
+      ],
+      [
+       "2027-01-01",
+       2115
       ]
      ]
     },
@@ -3682,12 +3744,12 @@
    "destino": "Bayahibe",
    "nombre": "Secrets La Romana Resort & Spa",
    "puntaje": 4.7,
-   "opiniones": 9322,
+   "opiniones": 9325,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.hyatt.com/secrets/en-US/seclr-secrets-la-romana-resort-spa?src=corp_lclb_google_seo_seclr&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChkI-p--gq6egZ4DGg0vZy8xMWMxd180dmRiEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4ukklSaYt1-4_1LB9ptmtTBusxp-_DvZ37mYmFxpPyMezofxrD96BsJcq1y0imCZ5RynxCoovrQOvnf99S3LGtwxsrwJ5cTDK8c4EfPCNKBg-rzazAZXZCarMUeC-bVpe_S4=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiabtkYAjuk-v64IMIAH0oFvJ5_B39Q_Lb8x88CrWnwTBDXpEcIpcFf5sN-sCzRKnkMuUDth6BXrmwOem-3H9GLjUBdqBvreZdIcXwb7PafFSyv3MhLA0FVLqJdSu_Ll4Vfv14=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 3249,
@@ -3714,12 +3776,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2304,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2268,
+     "visto": "2027-01-01T07:02:52Z",
      "historia": [
       [
        "2026-12-29",
        2304
+      ],
+      [
+       "2027-01-01",
+       2268
       ]
      ]
     },
@@ -3759,12 +3825,12 @@
    "destino": "Bayahibe",
    "nombre": "Dreams La Romana Resort & Spa",
    "puntaje": 4.7,
-   "opiniones": 5563,
+   "opiniones": 5564,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.hyatt.com/dreams/en-US/drelr-dreams-la-romana-resort-spa?src=corp_lclb_google_seo_drelr&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChkIlfH668-4trsyGg0vZy8xMWduc2Z2eTF5EAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgH3ngVgHp7CnZtM90juFkaMtYq57egZWt6meyoOwq44KRhCiGDgq_TtS3NV7a8t08o3xknEOWlSq6BL8DTwAwjKshzCWGtLEns4518_Zk0XCeuga6axKE-tnYQG6gCOE_LxERF8GB_9YxO=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQTupA_2ZwHTNOyXlheBAF-eyBKkHHt6dkc2LSNCmCKiW901i0DFk0O6uPPbz5j1WSKd5NkwtdJ_F4rtvQPs9DLdtNwpXd4aSZ7I0kFn_kNM4umrBW2wV9zevknlveBvKkfgGR8SYdLyn4=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2795,
@@ -3791,12 +3857,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2167,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 2125,
+     "visto": "2027-01-01T07:02:52Z",
      "historia": [
       [
        "2026-12-29",
        2167
+      ],
+      [
+       "2027-01-01",
+       2125
       ]
      ]
     },
@@ -3836,12 +3906,12 @@
    "destino": "Bayahibe",
    "nombre": "Dreams Dominicus La Romana",
    "puntaje": 4.4,
-   "opiniones": 6832,
+   "opiniones": 6834,
    "estrellas": 3,
    "ai": true,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/dreams/dominican-republic/dominicus-la-romana/?src=corp_lclb_google_seo_dredl&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChgIi4j-7divjsuhARoLL2cvMXRmYmpzanQQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8c--2Z2__gPhjmPRYDM237tFd4BMfVwTzeciM-5OsjWH70zGsjHaMvoyy57eG3dWrT1vY2Vi8v9cXAjVFFPX5K8GH8mp17uqmoq5RAntl47yQghw_nI_L2Ny4i4jCowgUFbhN7LNdwdCa=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikuJBpXSzFOVSO3HLJ-i-kR5aorjizphNB-vsm99q-eLIoxbquppFBtlwI4ZIseVUJyuwjz8cKYIbhbUgQT643_xOtdakU_KSwysImq7eL795aerXMUhhzRsb7mGj4RZzWFOsa8EooCUzD=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2735,
@@ -3868,12 +3938,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1826,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1862,
+     "visto": "2027-01-01T07:02:52Z",
      "historia": [
       [
        "2026-12-29",
        1826
+      ],
+      [
+       "2027-01-01",
+       1862
       ]
      ]
     },
@@ -3913,12 +3987,12 @@
    "destino": "Bayahibe",
    "nombre": "Sunscape Dominicus La Romana",
    "puntaje": 4.6,
-   "opiniones": 25551,
+   "opiniones": 25556,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.hyattinclusivecollection.com/en/resorts-hotels/sunscape/dominican-republic/dominicus-la-romana/?src=corp_lclb_google_seo_sudlr&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChoI8YqsloSj2IGDARoNL2cvMTFsMzk0ZDVxZxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgugSrAsBQ1QyRef1p5AQCwSrf091tlG_mAe8SL_KV-0SR-Bj3tXUQF9SfMprl2fbibaS-E0VZj4HqR2_yFkU4dF66W_eDTYUqmK51fvdU3agUNbuOb2J1wyP6NHCuspSHrJdFbPR4DYXGq=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjntPf4r-iiXs-FsUWxFS3adacb0s91GZUcBmwUpxL6_JWJ_2dn6m4Lz59ERJhIkte_sViC1Yp9dJhIafSH5yvpjE5LkGJFW3pb7B2n5Ob0SDkNDPBRVXE4irmrGA4FrH9LxcALJr3yTizX=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|7": {
      "total": 2068,
@@ -3945,12 +4019,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1853,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1890,
+     "visto": "2027-01-01T07:02:52Z",
      "historia": [
       [
        "2026-12-29",
        1853
+      ],
+      [
+       "2027-01-01",
+       1890
       ]
      ]
     },
@@ -4592,7 +4670,7 @@
    "ai": true,
    "link": "https://www.wyndhamhotels.com/es-xl/wyndham-grand/cancun-mexico/wyndham-grand-cancun-all-inclusive-resort-and-villas/overview",
    "token": "ChgIu5m4v_7RsJExGgwvZy8xMTl3bHdmZzUQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPerDF60NY6a1FQ34BNSum75rMagzRFStsD_otEbikyLGA3Gnl26st8b9s9yKLnnNrZ8qdLyODbFVzknzoqwHTF8IsQSXNnm82A_Nzm3Y-uKBbH0qBpaY3Q2UyY849NjwcRbg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiO4P8zwdJhbQfhcq4XTZ78naVb-uces62YT4t7a_p1rQqS4WJt2_8c76dSjjzwfIfxoHGkoyq3NIz_SZArJncFa4ZJ5g5OqaP8POxiIuV4iFy_o8cckzmbCbJ9bOsGhwhQBEo=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 1603,
@@ -4609,12 +4687,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 1537,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1526,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1537
+      ],
+      [
+       "2027-01-01",
+       1526
       ]
      ]
     },
@@ -4644,12 +4726,12 @@
    "destino": "Cancún",
    "nombre": "Sandos Cancun",
    "puntaje": 4.7,
-   "opiniones": 22745,
+   "opiniones": 22754,
    "estrellas": 5,
    "ai": true,
    "link": "https://www.sandos.com/sandos-cancun/cancun-mexico-resort-all-inclusive?utm_source=gmbcancun&utm_medium=localmap",
    "token": "ChkIgMq0qJfa0djDARoML2cvMTJocnc1cThrEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAJja4MwQ8yA_o4EiPq2zD4duBPlPtRRFfiS1p88w5EY9bv7hZ-ylqW4_W2w2z70r_rNjXUnHWbvmIN5TyMRQ6PuKp642vb6fOEWai4DiSCQjkQyjf63rfzPrNknnxyxztXJ8x=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLvdPdiVmDjDiFsb2uKPRPnGqs810vAV5yjtUlZALnnMCJaBq5NPbqM6LqDrXoyCTadnOLIABSKO40XASvK3Xd3jTMHw8cZrl8v2gUwELXM_Jv8CdG9LbzKiylixqZVi5yizcm=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-08-14|7": {
      "total": 2068,
@@ -4666,12 +4748,16 @@
      ]
     },
     "2027-09-11|7": {
-     "total": 2029,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1988,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        2029
+      ],
+      [
+       "2027-01-01",
+       1988
       ]
      ]
     },
@@ -4885,15 +4971,19 @@
    "ai": false,
    "link": "https://www.fiestamericana.com/hoteles-y-resorts/fiesta-americana-cancun-villas",
    "token": "ChcIiqSJq-DOraUlGgsvZy8xdGhtbTE1eBAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiecL-aahwJlYIbPodzMemwThOmEPKz6QuYVo4Lut8SySWJHuVEVhLer19QvxMohDKuk7Xrr6ok47isnQRQxxs_QM8adJPkKf-Ujes4HUTyYmkBH4Lrg8z3kgyhub6UPMddFvfxkA=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhytMvyVhYmG3N_DTuQjX3Q6CeBF1zg6PggB3h2SHD8HnG7ayhcboM8Rd-Q2urzDgQrqoE2rcusa-UvsxfI4eF-pCleCSUke7Z6Jz5LWB-BEV42ajNLPmxRKxGm4rXQt7nQQ-k9sg=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-09-11|7": {
-     "total": 1185,
-     "visto": "2026-12-29T16:41:48Z",
+     "total": 1312,
+     "visto": "2027-01-01T07:02:50Z",
      "historia": [
       [
        "2026-12-29",
        1185
+      ],
+      [
+       "2027-01-01",
+       1312
       ]
      ]
     },
@@ -5244,7 +5334,7 @@
    "ai": true,
    "link": "https://www.seadustcancun.com/",
    "token": "ChgIjLvp5qPXq7HbARoLL2cvMXY4Z2QybjUQAQ",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRAOWKUA0tloabXMA8iO6qvNmq4B4hq3_KXHYu5Nh9FaAND-hb9LgGE3nTDDMuK0mLSpGYps8ow0qel5xRotpANHk0KLflHYiK2zr0k5XC6yIgvvLnjQgsbZc2FhmWlPG_ESYNAw=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTiXC7-C-dZJ6SFqBUm8i2736xgfzUMOK79ZDdQxllhl4gJp3dzIAe6VpBmcXJW8RZGO_Z00tISsRLqTDsRUTmkfmayPO3hpURok7HUvOkwy5BBPwfgkILXP8CghH8Z6hFPZaK=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|10": {
      "total": 1835,
@@ -5263,6 +5353,16 @@
       [
        "2026-12-29",
        1626
+      ]
+     ]
+    },
+    "2027-09-11|7": {
+     "total": 1138,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       1138
       ]
      ]
     }
@@ -5295,12 +5395,12 @@
    "destino": "Cancún",
    "nombre": "Krystal Grand Cancún",
    "puntaje": 4.1,
-   "opiniones": 3376,
+   "opiniones": 3394,
    "estrellas": 5,
    "ai": false,
    "link": "https://www.krystalgrand-cancun.com/?partner=7423&utm_source=google&utm_medium=organic&utm_campaign=GoogleMyBusiness",
    "token": "ChkItOL6zdnBzcICGg0vZy8xMWg4M3dicTduEAE",
-   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAeF3sthnRuzz-GgZSFsRd_U_cMCYruJgGjTi1EwQH13j99u1IQoSLTITCm3U3PgtAEQ3aLbUNmRaZSdwSSFaLjJWOm70JCPajahDDre8YfLpNCqw75ZC8Q6A-6WQp5w32GW1_RKMu-WWZRCNj2L5q7SjUbidO35HdEFaO4ZT4zxyWO3BI-50pLkg=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsZLubIcYJvr3q43riBiHEkmB4NmEIFEy_NH9zT3RS0KykIUKgAX47NP83K_jKxXnl4AKvXI3IVgXAT4k682-ieVSA8Bt63y7SSumg1bGM9JOh2vagt19m8rla2bnYCE4LQ8wNDFQDkEY=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-07-10|10": {
      "total": 2034,
@@ -5319,6 +5419,16 @@
       [
        "2026-12-29",
        1865
+      ]
+     ]
+    },
+    "2027-09-11|7": {
+     "total": 1275,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       1275
       ]
      ]
     }
@@ -5509,12 +5619,12 @@
    "destino": "Cancún",
    "nombre": "Sunscape Cancun Resort & Spa",
    "puntaje": 4.4,
-   "opiniones": 8480,
+   "opiniones": 8486,
    "estrellas": 4,
    "ai": true,
    "link": "https://www.hyatt.com/sunscape/en-US/sucun-sunscape-cancun-resort-spa?src=corp_lclb_google_seo_sucun&utm_source=google&utm_medium=organic&utm_campaign=lmr",
    "token": "ChcIxNqfgo2hybVNGgsvZy8xdGRnNDg3YxAB",
-   "foto": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNsOBIXrucuunelPg5RVZ1e_LLhYzjAl-xakelgI2qi6dSCqan-xf4bVMG1mFeNffxyjB-4pOUItXybINGZZPEE_xPMNOHrhJ_ZTVgtkWjzO7cUiNscRsir43KA8AhV71CK175=s287-w287-h192-n-k-no-v1",
+   "foto": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD96V0iJsYSmKh6LVADJSt5oVM3-tFTMXiAibQKLYx-bQPne5ROszEfBKNAeojEdrQZvZRETGxKF0g5SpmNBWiNRW0zIgBtdEboHqKEa54PoP19yGnRtD-yFQm9GxqGjDqZ6OzviXQXLKUUM3mSnOlpcKCqas-yQ_NWb_TzEChqkicugJl-z-o8=s287-w287-h192-n-k-no-v1",
    "precios": {
     "2027-09-11|10": {
      "total": 2933,
@@ -5523,6 +5633,16 @@
       [
        "2026-12-29",
        2933
+      ]
+     ]
+    },
+    "2027-09-11|7": {
+     "total": 1912,
+     "visto": "2027-01-01T07:02:50Z",
+     "historia": [
+      [
+       "2027-01-01",
+       1912
       ]
      ]
     }
@@ -5657,14 +5777,14 @@
    "ok": "2026-12-31T19:55:10Z"
   },
   "Cancún|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:48Z",
+   "intento": "2027-01-01T07:02:50Z",
    "error": null,
-   "ok": "2026-12-29T16:41:48Z"
+   "ok": "2027-01-01T07:02:50Z"
   },
   "Bayahibe|2027-09-11|7": {
-   "intento": "2026-12-29T16:41:48Z",
+   "intento": "2027-01-01T07:02:52Z",
    "error": null,
-   "ok": "2026-12-29T16:41:48Z"
+   "ok": "2027-01-01T07:02:52Z"
   },
   "Aruba|2027-07-10|10": {
    "intento": "2026-12-29T16:41:48Z",
@@ -5778,5 +5898,5 @@
   "Cancún",
   "Bayahibe"
  ],
- "actualizado": "2026-12-31T19:55:11Z"
+ "actualizado": "2027-01-01T07:02:53Z"
 }
